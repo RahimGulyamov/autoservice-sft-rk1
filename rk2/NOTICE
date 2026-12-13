@@ -1,0 +1,8 @@
+Built with Qwen.
+
+Qwen is licensed under the Qwen RESEARCH LICENSE AGREEMENT, Copyright (c) Alibaba Cloud. All Rights Reserved.
+
+Modification notice:
+Educational SFT LoRA adaptation of Qwen/Qwen2.5-3B-Instruct, followed by DPO LoRA adaptation. Experiment code: RahimGulyamov,
+prepared with AI assistance. DPO training: 13 December 2026; three trials from the same RK1 SFT adapter.
+The selected adapter and its configuration are documented in outputs/selection.json.

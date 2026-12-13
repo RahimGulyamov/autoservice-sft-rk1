@@ -1,0 +1,8 @@
+{
+  "repository": "RahimGulyamov/autoservice-sft-rk1",
+  "commit": "bacfd2fd39443fd90a737bd0daabe796148c7bf9",
+  "adapter_files": {
+    "adapter_model.safetensors": "c5c115c781b9aac27b4f0f213f237c83800a2754b252dc338bbefe873c25bbc4",
+    "adapter_config.json": "1e8f0397bcaf550425d91702d456095799d56b460e99217922f3e86e3fb7f7dc"
+  }
+}

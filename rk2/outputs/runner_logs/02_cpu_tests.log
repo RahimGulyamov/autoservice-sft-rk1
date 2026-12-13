@@ -1,0 +1,16 @@
+
+COMMAND: /work/autoservice-rk2-20261212/env/torch291-rk2-v1/bin/python test_cpu.py
+test_both_bad_are_rejected (__main__.ProtocolTests) ... ok
+test_duplicate_candidates_rejected (__main__.ProtocolTests) ... ok
+test_formal_tiebreak_preserves_unedited_generations (__main__.ProtocolTests) ... ok
+test_group_split_and_frozen_regression (__main__.ProtocolTests) ... ok
+test_invalid_judge_not_imputed (__main__.ProtocolTests) ... ok
+test_json_fence_allowed_but_malformed_json_not_repaired (__main__.ProtocolTests) ... ok
+test_no_silent_truncation (__main__.ProtocolTests) ... ok
+test_position_disagreement_rejected (__main__.ProtocolTests) ... ok
+test_sources_parse (__main__.ProtocolTests) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.020s
+
+OK

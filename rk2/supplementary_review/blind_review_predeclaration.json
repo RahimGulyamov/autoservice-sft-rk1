@@ -1,0 +1,19 @@
+{
+  "kind": "pretest_supplementary_blind_review_predeclaration",
+  "recorded_utc": "2026-12-13T17:38:12.511086+00:00",
+  "actual_test_inputs_read": false,
+  "actual_inputs_prepared": false,
+  "fixtures_only_passed": 9,
+  "helper": {
+    "path": "/Users/r.gulyamov/Documents/ChatGPT/HW/rk2_corporate_run/20261212/prepare_blind_review.py",
+    "bytes": 33790,
+    "sha256": "a611368d9534ceb9ac7eda0c942e6e7ffccf37f296b5a80b267d23579767208d"
+  },
+  "plan": {
+    "path": "/private/tmp/rk2_blind_review_plan.md",
+    "private_copy": "/Users/r.gulyamov/Documents/ChatGPT/HW/rk2_corporate_run/20261212/blind_review_plan.md",
+    "bytes": 14334,
+    "sha256": "8c21fba69fd426bca49e078290520a6dd11c794723fcd5261eaa3d8f18173197"
+  },
+  "scope": "supplementary qualitative AI review; primary protocol and frozen selection unchanged"
+}

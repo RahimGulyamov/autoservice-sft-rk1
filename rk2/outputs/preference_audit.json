@@ -1,0 +1,12 @@
+{
+  "attempted_train": 40,
+  "attempted_dev": 8,
+  "retained_train": 27,
+  "retained_dev": 4,
+  "rejection_reasons": {
+    "no_stable_good_pair": 17
+  },
+  "ready": true,
+  "human_review": "not_performed_by_pipeline",
+  "all_candidates_from_saved_RK1_SFT": true
+}

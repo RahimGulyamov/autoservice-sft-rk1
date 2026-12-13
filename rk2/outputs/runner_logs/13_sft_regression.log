@@ -1,0 +1,38 @@
+
+COMMAND: /work/autoservice-rk2-20261212/env/torch291-rk2-v1/bin/python evaluate.py --variant sft --suite regression
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:02<00:02,  2.51s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.84s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.94s/it]
+/work/autoservice-rk2-20261212/env/torch291-rk2-v1/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.7` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/work/autoservice-rk2-20261212/env/torch291-rk2-v1/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.8` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/work/autoservice-rk2-20261212/env/torch291-rk2-v1/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+sft/regression: 1/24; format=False
+sft/regression: 2/24; format=False
+sft/regression: 3/24; format=False
+sft/regression: 4/24; format=False
+sft/regression: 5/24; format=True
+sft/regression: 6/24; format=True
+sft/regression: 7/24; format=False
+sft/regression: 8/24; format=True
+sft/regression: 9/24; format=True
+sft/regression: 10/24; format=False
+sft/regression: 11/24; format=True
+sft/regression: 12/24; format=True
+sft/regression: 13/24; format=True
+sft/regression: 14/24; format=True
+sft/regression: 15/24; format=True
+sft/regression: 16/24; format=True
+sft/regression: 17/24; format=True
+sft/regression: 18/24; format=False
+sft/regression: 19/24; format=True
+sft/regression: 20/24; format=False
+sft/regression: 21/24; format=True
+sft/regression: 22/24; format=True
+sft/regression: 23/24; format=True
+sft/regression: 24/24; format=True

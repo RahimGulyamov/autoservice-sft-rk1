@@ -1,0 +1,37 @@
+{
+  "model_id": "Qwen/Qwen2.5-3B-Instruct",
+  "model_revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "judge_id": "Qwen/Qwen2.5-7B-Instruct",
+  "judge_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "seed": 42,
+  "max_length": 1024,
+  "max_prompt_length": 512,
+  "max_new_tokens": 384,
+  "gradient_accumulation_steps": 4,
+  "candidate_count": 3,
+  "candidate_max": 5,
+  "temperature": 0.7,
+  "top_p": 0.9,
+  "min_train_pairs": 24,
+  "min_dev_pairs": 4,
+  "trials": [
+    {
+      "id": "conservative",
+      "beta": 0.1,
+      "learning_rate": 5e-06,
+      "steps": 40
+    },
+    {
+      "id": "baseline",
+      "beta": 0.1,
+      "learning_rate": 1e-05,
+      "steps": 40
+    },
+    {
+      "id": "stronger_beta",
+      "beta": 0.2,
+      "learning_rate": 1e-05,
+      "steps": 40
+    }
+  ]
+}

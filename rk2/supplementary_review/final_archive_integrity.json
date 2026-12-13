@@ -1,0 +1,23 @@
+{
+  "archive_sha256": "50ece5b2f0e84801fe12e965ddccd7baeb0d22d4af7d264727db546ea2ec3b6b",
+  "archive_bytes": 34989629,
+  "zip_crc_ok": true,
+  "same_current_test_stage_files": [
+    {
+      "path": "outputs/eval_sft_test.jsonl",
+      "sha256": "b6c980ca46966f15a8dbbfe046fbdc53d8a3db4c6a288d3a2e7b623e4487c5af"
+    },
+    {
+      "path": "outputs/eval_dpo_test.jsonl",
+      "sha256": "935b8d68b299c8b41609618e17ab5a47c79ccb480bc38879a1498c606ba2973e"
+    },
+    {
+      "path": "outputs/selection.json",
+      "sha256": "32b1ad047e881ff00fc2aa600ef9685ae44b66acce2d42acc874b71e87d78ae0"
+    },
+    {
+      "path": "outputs/environment.json",
+      "sha256": "c73e6a915914ae0a34006b735fa9f897178abc325f0549bbdf8bb8989383b3a2"
+    }
+  ]
+}

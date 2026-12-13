@@ -1,0 +1,52 @@
+
+COMMAND: /work/autoservice-rk2-20261212/env/torch291-rk2-v1/bin/python evaluate.py --judge
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:06,  2.25s/it]
+Loading checkpoint shards:  50%|█████     | 2/4 [00:04<00:04,  2.23s/it]
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:06<00:02,  2.21s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:08<00:00,  1.97s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:08<00:00,  2.07s/it]
+/work/autoservice-rk2-20261212/env/torch291-rk2-v1/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.7` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/work/autoservice-rk2-20261212/env/torch291-rk2-v1/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.8` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/work/autoservice-rk2-20261212/env/torch291-rk2-v1/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+Final judge 1/36; valid=True
+Final judge 2/36; valid=True
+Final judge 3/36; valid=True
+Final judge 4/36; valid=True
+Final judge 5/36; valid=True
+Final judge 6/36; valid=True
+Final judge 7/36; valid=True
+Final judge 8/36; valid=True
+Final judge 9/36; valid=True
+Final judge 10/36; valid=True
+Final judge 11/36; valid=True
+Final judge 12/36; valid=True
+Final judge 13/36; valid=True
+Final judge 14/36; valid=True
+Final judge 15/36; valid=True
+Final judge 16/36; valid=True
+Final judge 17/36; valid=True
+Final judge 18/36; valid=True
+Final judge 19/36; valid=True
+Final judge 20/36; valid=True
+Final judge 21/36; valid=True
+Final judge 22/36; valid=True
+Final judge 23/36; valid=True
+Final judge 24/36; valid=True
+Final judge 25/36; valid=True
+Final judge 26/36; valid=True
+Final judge 27/36; valid=True
+Final judge 28/36; valid=True
+Final judge 29/36; valid=True
+Final judge 30/36; valid=True
+Final judge 31/36; valid=True
+Final judge 32/36; valid=True
+Final judge 33/36; valid=True
+Final judge 34/36; valid=True
+Final judge 35/36; valid=True
+Final judge 36/36; valid=True

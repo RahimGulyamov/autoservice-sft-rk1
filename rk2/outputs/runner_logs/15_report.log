@@ -1,0 +1,5 @@
+
+COMMAND: /work/autoservice-rk2-20261212/env/torch291-rk2-v1/bin/python report.py
+mkdir -p failed for path /home/jovyan/.config/matplotlib: [Errno 13] Permission denied: '/home/jovyan/.config/matplotlib'
+Matplotlib created a temporary cache directory at /tmp/matplotlib-vycopftw because there was an issue with the default path (/home/jovyan/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+Сохранены REPORT_RK2.md, metrics.csv/json, per_example.csv, judge_summary.json и графики.

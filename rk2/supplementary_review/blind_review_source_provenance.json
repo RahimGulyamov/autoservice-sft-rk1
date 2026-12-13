@@ -1,0 +1,13 @@
+{
+  "source_archive": "13_dpo_test.zip",
+  "source_archive_sha256": "aa37004eac1841f36dccb6cb713becd664b438248eaa119abe949d74271c3360",
+  "source_archive_stage": "13_dpo_test",
+  "same_current_run_source": true,
+  "selection_verified": true,
+  "complete_evaluation_verified": [
+    "sft/test",
+    "dpo/test"
+  ],
+  "supplemented_sft_files_exact_manifest_sha": true,
+  "environment_sha256": "c73e6a915914ae0a34006b735fa9f897178abc325f0549bbdf8bb8989383b3a2"
+}

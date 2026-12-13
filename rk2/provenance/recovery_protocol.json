@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-08",
+  "reason": "Recovery rerun required after unconfirmed ZIP download and absent Colab project",
+  "first_attempt_artifacts": "not_available; rendered stdout retained separately, not final evaluation data",
+  "test_already_partly_observed": true,
+  "training_and_evaluation_protocol_unchanged": true,
+  "original_notebook_sha256": "46344afac37437a96574f1b9e1ff3eb062a6411eb7e65d597ffdffdcb6d9d4bb",
+  "changes": "Notebook runner persistence/transport, checkpoint_backup.py, documentation only",
+  "files": {
+    "config.json": {
+      "original_sha256": "9154b8822927edf1daaf9ba88b65d43441edc3152fc49c304cc3df00d95e6468",
+      "recovery_sha256": "9154b8822927edf1daaf9ba88b65d43441edc3152fc49c304cc3df00d95e6468",
+      "identical": true
+    },
+    "core.py": {
+      "original_sha256": "f903203fd1cf18cf15487f6f7925b8ad67008382bea4b3bab984aae2b2bd6a81",
+      "recovery_sha256": "f903203fd1cf18cf15487f6f7925b8ad67008382bea4b3bab984aae2b2bd6a81",
+      "identical": true
+    },
+    "scenarios.py": {
+      "original_sha256": "ece24ff64c6f2c3dbb5fcec868c88ed6851944304d3a07a96b4e2d455ab1a64c",
+      "recovery_sha256": "ece24ff64c6f2c3dbb5fcec868c88ed6851944304d3a07a96b4e2d455ab1a64c",
+      "identical": true
+    },
+    "preferences.py": {
+      "original_sha256": "629e2a700e66532acd150de8e31740e160c82fe1d4fd066360dcd08f3006352e",
+      "recovery_sha256": "629e2a700e66532acd150de8e31740e160c82fe1d4fd066360dcd08f3006352e",
+      "identical": true
+    },
+    "train_dpo.py": {
+      "original_sha256": "4b0f67a8fd1383b7d32bb5d6b3b03f3f6c2f771eb723a3a933d928df9aa4d4cd",
+      "recovery_sha256": "4b0f67a8fd1383b7d32bb5d6b3b03f3f6c2f771eb723a3a933d928df9aa4d4cd",
+      "identical": true
+    },
+    "evaluate.py": {
+      "original_sha256": "39a19a7bb0009e55c98301eca6206f51806002cb21135410bcbd1f0a6105794d",
+      "recovery_sha256": "39a19a7bb0009e55c98301eca6206f51806002cb21135410bcbd1f0a6105794d",
+      "identical": true
+    },
+    "rk1_common.py": {
+      "original_sha256": "4bf70a497314d41b807f149b1da96350b6f37b300e75df402fe6c57111354b63",
+      "recovery_sha256": "4bf70a497314d41b807f149b1da96350b6f37b300e75df402fe6c57111354b63",
+      "identical": true
+    },
+    "rk1_checks.py": {
+      "original_sha256": "ae852269b75555375dd96fc58401781c4aca93d988cfbab08bcbbd5e8c85a63f",
+      "recovery_sha256": "ae852269b75555375dd96fc58401781c4aca93d988cfbab08bcbbd5e8c85a63f",
+      "identical": true
+    },
+    "requirements-colab.txt": {
+      "original_sha256": "92da9c777401be8a671684723765d7e65a7bed84490b6392fb17e16e8919ffd2",
+      "recovery_sha256": "92da9c777401be8a671684723765d7e65a7bed84490b6392fb17e16e8919ffd2",
+      "identical": true
+    },
+    "prepare.py": {
+      "original_sha256": "60388d1637df92e55987f3800e76e7f76ddef502f220734d53ae8bf08cce1f77",
+      "recovery_sha256": "60388d1637df92e55987f3800e76e7f76ddef502f220734d53ae8bf08cce1f77",
+      "identical": true
+    },
+    "report.py": {
+      "original_sha256": "2ada3a253ee87040ea01f1d3d36cb2e7ed59e31139cfb156e2ed8ca8602aeb31",
+      "recovery_sha256": "2ada3a253ee87040ea01f1d3d36cb2e7ed59e31139cfb156e2ed8ca8602aeb31",
+      "identical": true
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "evidence_kind": "secondary_record_of_visible_colab_output_not_original_artifacts",
+  "date": "2026-12-10",
+  "notebook_url": "https://colab.research.google.com/drive/1MMtVQiLupukuU9lm75Zp7R3Qjxbz67eB",
+  "active_tab_id": "6",
+  "gpu_visible": "Tesla T4",
+  "drive_mounted_visible": true,
+  "verified_initial_backup_visible": {
+    "drive_path": "/content/drive/MyDrive/autoservice_rk2_backups/20261210T180357Z/00_initial.zip",
+    "sha256": "e1c6e003fb21123fd937a4025ba80e6ef06e5aa88a670156ca84e0a8a2a2ce68"
+  },
+  "last_observed_stage": "GPU session replaced before candidate stage finished; persistent-project transport fix in preparation",
+  "final_artifacts_received": false,
+  "note": "Initial cell first timed out mounting Drive; rerun after user completed Google confirmation succeeded. No training/evaluation configuration changed. Verify actual files before making claims about results.",
+  "cpu_protocol_tests_passed": 9,
+  "verified_stage_backups_visible": {
+    "01_install.zip": "fccb66d02d254ec9dccefa902f45fda1da93d5a1b8dc6e3082d79e825061c0a8",
+    "02_cpu_tests.zip": "c2c2944de65660849bdd2d490f0ab441785ba86d34f16461b6ea2cb481fab974",
+    "03_prepare.zip": "d58e303a3830d8cb74542e0b52a1c5f126fa897facc72a8506c1427afa48209b"
+  },
+  "last_visible_candidate_progress": {
+    "complete_questions": 40,
+    "current_question": 41,
+    "current_candidate": 2,
+    "planned_questions": 48,
+    "candidates_per_question": 3
+  },
+  "current_content_filepane_only_sample_data": true,
+  "candidate_artifacts_received": false,
+  "transport_failure": "Browser waitForEvent(download) hung despite timeout/Promise.race and reset CUA context; do not use waitForEvent(download/filechooser) again."
+}

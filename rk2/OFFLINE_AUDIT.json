@@ -1,0 +1,102 @@
+{
+  "root": "/Users/r.gulyamov/Documents/ChatGPT/HW/submission/rk2",
+  "status": "complete_offline_checks_with_warnings",
+  "ok": true,
+  "missing": [],
+  "failures": [],
+  "warnings": [
+    {
+      "code": "manual_audit_blank",
+      "detail": "The form exists but has no completed reviewer/verdict/reason; this is not an audit failure or evidence of expertise."
+    },
+    {
+      "code": "not_expert_labels",
+      "detail": "Offline consistency does not establish automotive correctness of preference labels."
+    },
+    {
+      "code": "limited_judge_coverage",
+      "detail": "All attempts exist, but invalid/position-unstable pairs limit claims; report coverage and denominators."
+    }
+  ],
+  "checks": [
+    {
+      "check": "frozen_protocol_sources",
+      "status": "passed"
+    },
+    {
+      "check": "required_files",
+      "status": "passed"
+    },
+    {
+      "check": "input_and_environment_provenance",
+      "status": "passed"
+    },
+    {
+      "check": "artifact_hashes",
+      "status": "passed"
+    },
+    {
+      "check": "manual_review_status",
+      "status": "passed"
+    },
+    {
+      "check": "frozen_splits",
+      "status": "passed"
+    },
+    {
+      "check": "preference_provenance_and_reselection",
+      "status": "passed"
+    },
+    {
+      "check": "trial_conservative",
+      "status": "passed"
+    },
+    {
+      "check": "trial_baseline",
+      "status": "passed"
+    },
+    {
+      "check": "trial_stronger_beta",
+      "status": "passed"
+    },
+    {
+      "check": "frozen_selection_and_all_evaluations",
+      "status": "passed"
+    },
+    {
+      "check": "final_judge_coverage_and_summary",
+      "status": "passed"
+    },
+    {
+      "check": "recomputed_metrics_and_csv",
+      "status": "passed"
+    }
+  ],
+  "observations": {
+    "required_files": 58,
+    "hashed_files_checked": 196,
+    "manual_rows_completed": 0,
+    "split_rows": {
+      "train": 40,
+      "dev": 8,
+      "test": 18,
+      "regression": 24
+    },
+    "preference_pairs": {
+      "train": 27,
+      "dev": 4
+    },
+    "judge": {
+      "total_rows": 36,
+      "valid_rows": 36,
+      "stable_pairs": 15,
+      "order_disagreements": 3,
+      "invalid_pairs": 0
+    }
+  },
+  "limits": [
+    "No GPU execution or automotive expertise is certified.",
+    "Report prose, chart rendering and public-link access still require review.",
+    "A snapshot may be intact while experimentally incomplete."
+  ]
+}

@@ -1,0 +1,198 @@
+
+COMMAND: /work/autoservice-rk2-20261212/env/torch291-rk2-v1/bin/python train_dpo.py --trial stronger_beta
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:02<00:02,  2.48s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.83s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.92s/it]
+Hashing the frozen NF4 base parameters before training...
+No label_names provided for model class `PeftModelForCausalLM`. Since `PeftModel` hides base models input arguments, if label_names is not given, label_names can't be set automatically within `Trainer`. Note that empty label_names list will be used instead.
+
+Eval dataset reference log probs:   0%|          | 0/4 [00:00<?, ?it/s]
+Eval dataset reference log probs:  25%|██▌       | 1/4 [00:00<00:00,  7.56it/s]
+Eval dataset reference log probs:  50%|█████     | 2/4 [00:00<00:00,  8.34it/s]
+Eval dataset reference log probs:  75%|███████▌  | 3/4 [00:00<00:00,  8.99it/s]
+Eval dataset reference log probs: 100%|██████████| 4/4 [00:00<00:00,  9.10it/s]
+Eval dataset reference log probs: 100%|██████████| 4/4 [00:00<00:00,  8.84it/s]
+
+  0%|          | 0/4 [00:00<?, ?it/s]
+ 75%|███████▌  | 3/4 [00:00<00:00, 20.50it/s]
+100%|██████████| 4/4 [00:00<00:00, 17.88it/s]
+
+Train dataset reference log probs:   0%|          | 0/27 [00:00<?, ?it/s]
+Train dataset reference log probs:   4%|▎         | 1/27 [00:00<00:05,  4.52it/s]
+Train dataset reference log probs:   7%|▋         | 2/27 [00:00<00:05,  4.59it/s]
+Train dataset reference log probs:  11%|█         | 3/27 [00:00<00:05,  4.56it/s]
+Train dataset reference log probs:  15%|█▍        | 4/27 [00:00<00:05,  4.46it/s]
+Train dataset reference log probs:  19%|█▊        | 5/27 [00:01<00:05,  4.40it/s]
+Train dataset reference log probs:  22%|██▏       | 6/27 [00:01<00:04,  4.24it/s]
+Train dataset reference log probs:  26%|██▌       | 7/27 [00:01<00:04,  4.21it/s]
+Train dataset reference log probs:  30%|██▉       | 8/27 [00:01<00:04,  4.35it/s]
+Train dataset reference log probs:  33%|███▎      | 9/27 [00:02<00:04,  4.50it/s]
+Train dataset reference log probs:  37%|███▋      | 10/27 [00:02<00:03,  4.52it/s]
+Train dataset reference log probs:  41%|████      | 11/27 [00:02<00:03,  4.59it/s]
+Train dataset reference log probs:  44%|████▍     | 12/27 [00:02<00:03,  4.58it/s]
+Train dataset reference log probs:  48%|████▊     | 13/27 [00:02<00:03,  4.61it/s]
+Train dataset reference log probs:  52%|█████▏    | 14/27 [00:03<00:02,  4.72it/s]
+Train dataset reference log probs:  56%|█████▌    | 15/27 [00:03<00:02,  4.77it/s]
+Train dataset reference log probs:  59%|█████▉    | 16/27 [00:03<00:02,  4.72it/s]
+Train dataset reference log probs:  63%|██████▎   | 17/27 [00:03<00:02,  4.58it/s]
+Train dataset reference log probs:  67%|██████▋   | 18/27 [00:03<00:01,  4.61it/s]
+Train dataset reference log probs:  70%|███████   | 19/27 [00:04<00:01,  4.55it/s]
+Train dataset reference log probs:  74%|███████▍  | 20/27 [00:04<00:01,  4.49it/s]
+Train dataset reference log probs:  78%|███████▊  | 21/27 [00:04<00:01,  4.46it/s]
+Train dataset reference log probs:  81%|████████▏ | 22/27 [00:04<00:01,  4.35it/s]
+Train dataset reference log probs:  85%|████████▌ | 23/27 [00:05<00:00,  4.38it/s]
+Train dataset reference log probs:  89%|████████▉ | 24/27 [00:05<00:00,  4.41it/s]
+Train dataset reference log probs:  93%|█████████▎| 25/27 [00:05<00:00,  4.41it/s]
+Train dataset reference log probs:  96%|█████████▋| 26/27 [00:05<00:00,  4.36it/s]
+Train dataset reference log probs: 100%|██████████| 27/27 [00:06<00:00,  4.34it/s]
+Train dataset reference log probs: 100%|██████████| 27/27 [00:06<00:00,  4.47it/s]
+
+  0%|          | 0/40 [00:00<?, ?it/s]
+  2%|▎         | 1/40 [00:01<00:47,  1.22s/it]
+                                              
+{'loss': 0.6931, 'grad_norm': 20.666902542114258, 'learning_rate': 0.0, 'rewards/chosen': 0.0, 'rewards/rejected': 0.0, 'rewards/accuracies': 0.0, 'rewards/margins': 0.0, 'logps/chosen': -140.1824951171875, 'logps/rejected': -101.54029846191406, 'logits/chosen': -3.0651943683624268, 'logits/rejected': -3.145627498626709, 'epoch': 0.15}
+
+  2%|▎         | 1/40 [00:01<00:47,  1.22s/it]
+  5%|▌         | 2/40 [00:02<00:44,  1.16s/it]
+  8%|▊         | 3/40 [00:03<00:41,  1.13s/it]
+ 10%|█         | 4/40 [00:04<00:40,  1.12s/it]
+ 12%|█▎        | 5/40 [00:05<00:39,  1.11s/it]
+                                              
+{'loss': 0.696, 'grad_norm': 22.071758270263672, 'learning_rate': 7.500000000000001e-06, 'rewards/chosen': -0.0044373502023518085, 'rewards/rejected': -0.0002875329228118062, 'rewards/accuracies': 0.5625, 'rewards/margins': -0.004149818327277899, 'logps/chosen': -127.12847900390625, 'logps/rejected': -128.61012268066406, 'logits/chosen': -3.1746163368225098, 'logits/rejected': -3.1657323837280273, 'epoch': 0.74}
+
+ 12%|█▎        | 5/40 [00:05<00:39,  1.11s/it]
+ 15%|█▌        | 6/40 [00:06<00:38,  1.12s/it]
+ 18%|█▊        | 7/40 [00:07<00:33,  1.03s/it]
+ 20%|██        | 8/40 [00:08<00:34,  1.07s/it]
+ 22%|██▎       | 9/40 [00:09<00:33,  1.08s/it]
+ 25%|██▌       | 10/40 [00:11<00:34,  1.16s/it]
+                                               
+{'loss': 0.5827, 'grad_norm': 16.462045669555664, 'learning_rate': 9.698463103929542e-06, 'rewards/chosen': 0.09943872690200806, 'rewards/rejected': -0.07338714599609375, 'rewards/accuracies': 0.7894737124443054, 'rewards/margins': 0.1728258728981018, 'logps/chosen': -121.2294692993164, 'logps/rejected': -132.15777587890625, 'logits/chosen': -3.174616575241089, 'logits/rejected': -3.162315845489502, 'epoch': 1.44}
+
+ 25%|██▌       | 10/40 [00:11<00:34,  1.16s/it]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A
+
+ 75%|███████▌  | 3/4 [00:00<00:00, 21.53it/s][A
+                                               
+
+                                             
+[A{'eval_loss': 0.7847767472267151, 'eval_model_preparation_time': 0.0028, 'eval_runtime': 0.2742, 'eval_samples_per_second': 14.587, 'eval_steps_per_second': 14.587, 'eval_rewards/chosen': -0.07462577521800995, 'eval_rewards/rejected': 0.09152144938707352, 'eval_rewards/accuracies': 0.25, 'eval_rewards/margins': -0.16614723205566406, 'eval_logps/chosen': -142.01162719726562, 'eval_logps/rejected': -120.44439697265625, 'eval_logits/chosen': -3.1412510871887207, 'eval_logits/rejected': -3.145923137664795, 'epoch': 1.44}
+
+ 25%|██▌       | 10/40 [00:11<00:34,  1.16s/it]
+
+100%|██████████| 4/4 [00:00<00:00, 21.53it/s][A
+
+                                             [A
+ 28%|██▊       | 11/40 [00:12<00:35,  1.23s/it]
+ 30%|███       | 12/40 [00:13<00:33,  1.19s/it]
+ 32%|███▎      | 13/40 [00:14<00:31,  1.16s/it]
+ 35%|███▌      | 14/40 [00:15<00:27,  1.06s/it]
+ 38%|███▊      | 15/40 [00:16<00:26,  1.07s/it]
+                                               
+{'loss': 0.5481, 'grad_norm': 17.7335205078125, 'learning_rate': 8.535533905932739e-06, 'rewards/chosen': 0.10171694308519363, 'rewards/rejected': -0.2142680138349533, 'rewards/accuracies': 0.8947368264198303, 'rewards/margins': 0.31598496437072754, 'logps/chosen': -115.96820831298828, 'logps/rejected': -128.4185791015625, 'logits/chosen': -3.1542892456054688, 'logits/rejected': -3.1473681926727295, 'epoch': 2.15}
+
+ 38%|███▊      | 15/40 [00:16<00:26,  1.07s/it]
+ 40%|████      | 16/40 [00:17<00:26,  1.08s/it]
+ 42%|████▎     | 17/40 [00:19<00:25,  1.11s/it]
+ 45%|████▌     | 18/40 [00:20<00:26,  1.19s/it]
+ 48%|████▊     | 19/40 [00:21<00:24,  1.16s/it]
+ 50%|█████     | 20/40 [00:22<00:22,  1.14s/it]
+                                               
+{'loss': 0.5316, 'grad_norm': 12.955986976623535, 'learning_rate': 6.710100716628345e-06, 'rewards/chosen': 0.2012941837310791, 'rewards/rejected': -0.22157004475593567, 'rewards/accuracies': 0.8999999761581421, 'rewards/margins': 0.42286425828933716, 'logps/chosen': -126.14447021484375, 'logps/rejected': -116.82633972167969, 'logits/chosen': -3.168896436691284, 'logits/rejected': -3.1751484870910645, 'epoch': 2.89}
+
+ 50%|█████     | 20/40 [00:22<00:22,  1.14s/it]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A
+
+ 75%|███████▌  | 3/4 [00:00<00:00, 22.15it/s][A
+                                               
+
+                                             
+[A{'eval_loss': 0.6550970673561096, 'eval_model_preparation_time': 0.0028, 'eval_runtime': 0.273, 'eval_samples_per_second': 14.65, 'eval_steps_per_second': 14.65, 'eval_rewards/chosen': 0.2351737916469574, 'eval_rewards/rejected': 0.12402001023292542, 'eval_rewards/accuracies': 0.75, 'eval_rewards/margins': 0.11115379631519318, 'eval_logps/chosen': -140.46263122558594, 'eval_logps/rejected': -120.28190612792969, 'eval_logits/chosen': -3.1475088596343994, 'eval_logits/rejected': -3.1531014442443848, 'epoch': 2.89}
+
+ 50%|█████     | 20/40 [00:22<00:22,  1.14s/it]
+
+100%|██████████| 4/4 [00:00<00:00, 22.15it/s][A
+
+                                             [A
+ 52%|█████▎    | 21/40 [00:23<00:21,  1.13s/it]
+ 55%|█████▌    | 22/40 [00:24<00:20,  1.12s/it]
+ 57%|█████▊    | 23/40 [00:25<00:18,  1.11s/it]
+ 60%|██████    | 24/40 [00:26<00:17,  1.11s/it]
+ 62%|██████▎   | 25/40 [00:28<00:17,  1.18s/it]
+                                               
+{'loss': 0.4076, 'grad_norm': 13.936593055725098, 'learning_rate': 5e-06, 'rewards/chosen': 0.2960078716278076, 'rewards/rejected': -0.36595386266708374, 'rewards/accuracies': 1.0, 'rewards/margins': 0.6619617938995361, 'logps/chosen': -127.01917266845703, 'logps/rejected': -126.03205871582031, 'logits/chosen': -3.1393117904663086, 'logits/rejected': -3.133742094039917, 'epoch': 3.59}
+
+ 62%|██████▎   | 25/40 [00:28<00:17,  1.18s/it]
+ 65%|██████▌   | 26/40 [00:29<00:16,  1.16s/it]
+ 68%|██████▊   | 27/40 [00:30<00:14,  1.14s/it]
+ 70%|███████   | 28/40 [00:31<00:12,  1.05s/it]
+ 72%|███████▎  | 29/40 [00:32<00:11,  1.06s/it]
+ 75%|███████▌  | 30/40 [00:33<00:10,  1.08s/it]
+                                               
+{'loss': 0.4067, 'grad_norm': 11.72343921661377, 'learning_rate': 2.886908691296504e-06, 'rewards/chosen': 0.38087376952171326, 'rewards/rejected': -0.3058594763278961, 'rewards/accuracies': 1.0, 'rewards/margins': 0.6867333054542542, 'logps/chosen': -119.57743072509766, 'logps/rejected': -120.62432098388672, 'logits/chosen': -3.1845691204071045, 'logits/rejected': -3.1944808959960938, 'epoch': 4.3}
+
+ 75%|███████▌  | 30/40 [00:33<00:10,  1.08s/it]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A
+
+ 75%|███████▌  | 3/4 [00:00<00:00, 22.11it/s][A
+                                               
+
+                                             
+[A{'eval_loss': 0.6449576020240784, 'eval_model_preparation_time': 0.0028, 'eval_runtime': 0.2769, 'eval_samples_per_second': 14.445, 'eval_steps_per_second': 14.445, 'eval_rewards/chosen': 0.27160683274269104, 'eval_rewards/rejected': 0.11770706623792648, 'eval_rewards/accuracies': 0.75, 'eval_rewards/margins': 0.15389975905418396, 'eval_logps/chosen': -140.28045654296875, 'eval_logps/rejected': -120.31346130371094, 'eval_logits/chosen': -3.1502785682678223, 'eval_logits/rejected': -3.1559953689575195, 'epoch': 4.3}
+
+ 75%|███████▌  | 30/40 [00:33<00:10,  1.08s/it]
+
+100%|██████████| 4/4 [00:00<00:00, 22.11it/s][A
+
+                                             [A
+ 78%|███████▊  | 31/40 [00:34<00:10,  1.17s/it]
+ 80%|████████  | 32/40 [00:36<00:09,  1.15s/it]
+ 82%|████████▎ | 33/40 [00:37<00:08,  1.21s/it]
+ 85%|████████▌ | 34/40 [00:38<00:07,  1.18s/it]
+ 88%|████████▊ | 35/40 [00:39<00:05,  1.08s/it]
+                                               
+{'loss': 0.3365, 'grad_norm': 8.963937759399414, 'learning_rate': 1.1697777844051105e-06, 'rewards/chosen': 0.41310808062553406, 'rewards/rejected': -0.4901018738746643, 'rewards/accuracies': 1.0, 'rewards/margins': 0.9032099843025208, 'logps/chosen': -116.46647644042969, 'logps/rejected': -132.3999786376953, 'logits/chosen': -3.1748549938201904, 'logits/rejected': -3.1553521156311035, 'epoch': 5.0}
+
+ 88%|████████▊ | 35/40 [00:39<00:05,  1.08s/it]
+ 90%|█████████ | 36/40 [00:40<00:04,  1.08s/it]
+ 92%|█████████▎| 37/40 [00:41<00:03,  1.09s/it]
+ 95%|█████████▌| 38/40 [00:42<00:02,  1.10s/it]
+ 98%|█████████▊| 39/40 [00:43<00:01,  1.10s/it]
+100%|██████████| 40/40 [00:44<00:00,  1.10s/it]
+                                               
+{'loss': 0.3578, 'grad_norm': 11.76144027709961, 'learning_rate': 1.7037086855465902e-07, 'rewards/chosen': 0.38550591468811035, 'rewards/rejected': -0.5206326246261597, 'rewards/accuracies': 1.0, 'rewards/margins': 0.90613853931427, 'logps/chosen': -122.30733489990234, 'logps/rejected': -126.31571197509766, 'logits/chosen': -3.1623916625976562, 'logits/rejected': -3.1572682857513428, 'epoch': 5.74}
+
+100%|██████████| 40/40 [00:44<00:00,  1.10s/it]
+
+  0%|          | 0/4 [00:00<?, ?it/s][A
+
+ 75%|███████▌  | 3/4 [00:00<00:00, 22.11it/s][A
+                                               
+
+                                             
+[A{'eval_loss': 0.6448770761489868, 'eval_model_preparation_time': 0.0028, 'eval_runtime': 0.2802, 'eval_samples_per_second': 14.276, 'eval_steps_per_second': 14.276, 'eval_rewards/chosen': 0.2794124484062195, 'eval_rewards/rejected': 0.11841889470815659, 'eval_rewards/accuracies': 0.75, 'eval_rewards/margins': 0.16099359095096588, 'eval_logps/chosen': -140.24143981933594, 'eval_logps/rejected': -120.3099136352539, 'eval_logits/chosen': -3.1511850357055664, 'eval_logits/rejected': -3.1568057537078857, 'epoch': 5.74}
+
+100%|██████████| 40/40 [00:45<00:00,  1.10s/it]
+
+100%|██████████| 4/4 [00:00<00:00, 22.11it/s][A
+
+                                             [A
+                                               
+{'train_runtime': 45.1626, 'train_samples_per_second': 3.543, 'train_steps_per_second': 0.886, 'train_loss': 0.48330414593219756, 'epoch': 5.74}
+
+100%|██████████| 40/40 [00:45<00:00,  1.10s/it]
+100%|██████████| 40/40 [00:45<00:00,  1.13s/it]
+
+  0%|          | 0/4 [00:00<?, ?it/s]
+ 75%|███████▌  | 3/4 [00:00<00:00, 22.07it/s]
+100%|██████████| 4/4 [00:00<00:00, 19.62it/s]
+Checking frozen reference and base parameter hashes...
+/work/autoservice-rk2-20261212/env/torch291-rk2-v1/lib/python3.10/site-packages/peft/utils/save_and_load.py:236: UserWarning: Could not find a config file in Qwen/Qwen2.5-3B-Instruct - will assume that the vocabulary was not modified.
+  warnings.warn(
+Completed stronger_beta: /work/autoservice-rk2-20261212/run/autoservice_rk2/outputs/trials/stronger_beta/adapter

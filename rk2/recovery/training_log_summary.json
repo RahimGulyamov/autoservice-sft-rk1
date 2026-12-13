@@ -1,0 +1,1337 @@
+{
+  "recovery_status": "partial_evidence_only_not_submission_complete",
+  "source_file": "colab_visible_outputs.json",
+  "source_sha256": "a877d616619b0be1731782a722bb6dafc33d6474c44fdd1d6cf0370e30395ab4",
+  "source_captured_at": "2026-12-07T19:39:05.901Z",
+  "source_description": "Rendered Colab cell outputs after completed execution; not a replacement for original JSONL or weights",
+  "scope": "Recovered only explicitly printed training metrics, completion messages and dev-selection facts. No original weights, raw preference pairs or model answers are reconstructed.",
+  "step_provenance": "Optimizer step is inferred from the nearest preceding progress bar whose denominator equals the configured optimizer-step budget, not from a printed JSON step field.",
+  "preference_audit_printed": {
+    "attempted_train": 40,
+    "attempted_dev": 8,
+    "retained_train": 26,
+    "retained_dev": 4,
+    "rejection_reasons": {
+      "no_stable_good_pair": 18
+    },
+    "ready": true,
+    "human_review": "not_performed_by_pipeline",
+    "all_candidates_from_saved_RK1_SFT": true
+  },
+  "runs": {
+    "smoke": {
+      "source_cell": "10",
+      "command": "train_dpo.py --smoke",
+      "evidence_type": "rendered_stdout_recovered_not_original_metrics_file",
+      "printed_trial_configuration": null,
+      "completion_marker_observed": true,
+      "colab_adapter_path_printed": "/content/autoservice_rk2/outputs/smoke/adapter",
+      "observed_completed_optimizer_step": 1,
+      "all_recovered_numeric_log_values_finite": true,
+      "traceback_visible_in_command_segment": false,
+      "training_log_records": [
+        {
+          "step_inferred_from_progress": 1,
+          "source_cell": "10",
+          "source_line_within_command_segment": 37,
+          "source_cell_character_offset": 2661,
+          "metrics": {
+            "loss": 0.6931,
+            "grad_norm": 19.298982620239258,
+            "learning_rate": 5e-06,
+            "rewards/chosen": 0.0,
+            "rewards/rejected": 0.0,
+            "rewards/accuracies": 0.0,
+            "rewards/margins": 0.0,
+            "logps/chosen": -87.07881164550781,
+            "logps/rejected": -165.46548461914062,
+            "logits/chosen": -3.2152812480926514,
+            "logits/rejected": -3.1966161727905273,
+            "epoch": 0.25
+          }
+        }
+      ],
+      "scheduled_eval_log_records": [],
+      "trainer_runtime_summary_printed": {
+        "train_runtime": 2.0325,
+        "train_samples_per_second": 0.492,
+        "train_steps_per_second": 0.492,
+        "train_loss": 0.6931471824645996,
+        "epoch": 0.25
+      },
+      "first_logged_training_metrics": {
+        "loss": 0.6931,
+        "grad_norm": 19.298982620239258,
+        "learning_rate": 5e-06,
+        "rewards/chosen": 0.0,
+        "rewards/rejected": 0.0,
+        "rewards/accuracies": 0.0,
+        "rewards/margins": 0.0,
+        "logps/chosen": -87.07881164550781,
+        "logps/rejected": -165.46548461914062,
+        "logits/chosen": -3.2152812480926514,
+        "logits/rejected": -3.1966161727905273,
+        "epoch": 0.25
+      },
+      "last_logged_training_metrics": {
+        "loss": 0.6931,
+        "grad_norm": 19.298982620239258,
+        "learning_rate": 5e-06,
+        "rewards/chosen": 0.0,
+        "rewards/rejected": 0.0,
+        "rewards/accuracies": 0.0,
+        "rewards/margins": 0.0,
+        "logps/chosen": -87.07881164550781,
+        "logps/rejected": -165.46548461914062,
+        "logits/chosen": -3.2152812480926514,
+        "logits/rejected": -3.1966161727905273,
+        "epoch": 0.25
+      },
+      "last_printed_scheduled_eval_metrics": null,
+      "unprinted_values_not_recovered": [
+        "peak_gpu_gib",
+        "train_seconds from original summary.json",
+        "manual sanity logps and gradients from sanity.json",
+        "full frozen-base and reference digest values"
+      ],
+      "integrity_gate_interpretation": {
+        "literal_evidence": "Checking frozen reference and base parameter hashes... followed by Completed marker",
+        "conditional_on_supplied_train_dpo_source": "That marker follows the finite-gradient / initial logps checks, immutable reference/base assertions, policy-change assertion, and safetensors existence check.",
+        "independently_recomputed_from_weights": false
+      },
+      "downloaded_weights_verified_locally": false
+    },
+    "conservative": {
+      "source_cell": "12",
+      "command": "train_dpo.py --trial conservative",
+      "evidence_type": "rendered_stdout_recovered_not_original_metrics_file",
+      "printed_trial_configuration": {
+        "id": "conservative",
+        "beta": 0.1,
+        "learning_rate": 5e-06,
+        "steps": 40
+      },
+      "completion_marker_observed": true,
+      "colab_adapter_path_printed": "/content/autoservice_rk2/outputs/trials/conservative/adapter",
+      "observed_completed_optimizer_step": 40,
+      "all_recovered_numeric_log_values_finite": true,
+      "traceback_visible_in_command_segment": false,
+      "training_log_records": [
+        {
+          "step_inferred_from_progress": 1,
+          "source_cell": "12",
+          "source_line_within_command_segment": 63,
+          "source_cell_character_offset": 8324,
+          "metrics": {
+            "loss": 0.6931,
+            "grad_norm": 8.588112831115723,
+            "learning_rate": 0.0,
+            "rewards/chosen": 0.0,
+            "rewards/rejected": 0.0,
+            "rewards/accuracies": 0.0,
+            "rewards/margins": 0.0,
+            "logps/chosen": -169.12451171875,
+            "logps/rejected": -122.62557983398438,
+            "logits/chosen": -3.0022025108337402,
+            "logits/rejected": -3.0914182662963867,
+            "epoch": 0.15
+          }
+        },
+        {
+          "step_inferred_from_progress": 5,
+          "source_cell": "12",
+          "source_line_within_command_segment": 71,
+          "source_cell_character_offset": 8943,
+          "metrics": {
+            "loss": 0.6918,
+            "grad_norm": 9.80918025970459,
+            "learning_rate": 5e-06,
+            "rewards/chosen": 0.0028300760313868523,
+            "rewards/rejected": 0.00017926690634340048,
+            "rewards/accuracies": 0.4375,
+            "rewards/margins": 0.0026508094742894173,
+            "logps/chosen": -124.26732635498047,
+            "logps/rejected": -120.65758514404297,
+            "logits/chosen": -3.1589560508728027,
+            "logits/rejected": -3.1641738414764404,
+            "epoch": 0.77
+          }
+        },
+        {
+          "step_inferred_from_progress": 10,
+          "source_cell": "12",
+          "source_line_within_command_segment": 80,
+          "source_cell_character_offset": 9673,
+          "metrics": {
+            "loss": 0.5996,
+            "grad_norm": 8.429102897644043,
+            "learning_rate": 4.765769467591626e-06,
+            "rewards/chosen": 0.04133966192603111,
+            "rewards/rejected": -0.014207925647497177,
+            "rewards/accuracies": 0.9444444179534912,
+            "rewards/margins": 0.05554759129881859,
+            "logps/chosen": -111.79256439208984,
+            "logps/rejected": -131.23194885253906,
+            "logits/chosen": -3.175930976867676,
+            "logits/rejected": -3.152954578399658,
+            "epoch": 1.46
+          }
+        },
+        {
+          "step_inferred_from_progress": 15,
+          "source_cell": "12",
+          "source_line_within_command_segment": 107,
+          "source_cell_character_offset": 11367,
+          "metrics": {
+            "loss": 0.5875,
+            "grad_norm": 8.256980895996094,
+            "learning_rate": 4.106969024216348e-06,
+            "rewards/chosen": 0.05449884012341499,
+            "rewards/rejected": -0.028568288311362267,
+            "rewards/accuracies": 0.9444444179534912,
+            "rewards/margins": 0.08306713402271271,
+            "logps/chosen": -137.61705017089844,
+            "logps/rejected": -119.63943481445312,
+            "logits/chosen": -3.1347498893737793,
+            "logits/rejected": -3.1626532077789307,
+            "epoch": 2.15
+          }
+        },
+        {
+          "step_inferred_from_progress": 20,
+          "source_cell": "12",
+          "source_line_within_command_segment": 116,
+          "source_cell_character_offset": 12126,
+          "metrics": {
+            "loss": 0.6233,
+            "grad_norm": 8.755036354064941,
+            "learning_rate": 3.147047612756302e-06,
+            "rewards/chosen": 0.0935870036482811,
+            "rewards/rejected": -0.05359745770692825,
+            "rewards/accuracies": 1.0,
+            "rewards/margins": 0.14718444645404816,
+            "logps/chosen": -131.25726318359375,
+            "logps/rejected": -126.8615493774414,
+            "logits/chosen": -3.1565628051757812,
+            "logits/rejected": -3.155035972595215,
+            "epoch": 2.92
+          }
+        },
+        {
+          "step_inferred_from_progress": 25,
+          "source_cell": "12",
+          "source_line_within_command_segment": 143,
+          "source_cell_character_offset": 13805,
+          "metrics": {
+            "loss": 0.554,
+            "grad_norm": 17.52659034729004,
+            "learning_rate": 2.0658795558326745e-06,
+            "rewards/chosen": 0.09577535092830658,
+            "rewards/rejected": -0.06803452968597412,
+            "rewards/accuracies": 1.0,
+            "rewards/margins": 0.1638098955154419,
+            "logps/chosen": -120.08168029785156,
+            "logps/rejected": -126.10114288330078,
+            "logits/chosen": -3.1433145999908447,
+            "logits/rejected": -3.1582860946655273,
+            "epoch": 3.62
+          }
+        },
+        {
+          "step_inferred_from_progress": 30,
+          "source_cell": "12",
+          "source_line_within_command_segment": 152,
+          "source_cell_character_offset": 14547,
+          "metrics": {
+            "loss": 0.5255,
+            "grad_norm": 9.40600872039795,
+            "learning_rate": 1.0660589091223854e-06,
+            "rewards/chosen": 0.12469323724508286,
+            "rewards/rejected": -0.10969316959381104,
+            "rewards/accuracies": 1.0,
+            "rewards/margins": 0.2343863844871521,
+            "logps/chosen": -137.5253143310547,
+            "logps/rejected": -121.146728515625,
+            "logits/chosen": -3.180929183959961,
+            "logits/rejected": -3.159508466720581,
+            "epoch": 4.31
+          }
+        },
+        {
+          "step_inferred_from_progress": 35,
+          "source_cell": "12",
+          "source_line_within_command_segment": 179,
+          "source_cell_character_offset": 16220,
+          "metrics": {
+            "loss": 0.5392,
+            "grad_norm": 4.738091945648193,
+            "learning_rate": 3.3493649053890325e-07,
+            "rewards/chosen": 0.13172759115695953,
+            "rewards/rejected": -0.06974831968545914,
+            "rewards/accuracies": 1.0,
+            "rewards/margins": 0.20147593319416046,
+            "logps/chosen": -123.47794342041016,
+            "logps/rejected": -124.13126373291016,
+            "logits/chosen": -3.1419360637664795,
+            "logits/rejected": -3.1597063541412354,
+            "epoch": 5.0
+          }
+        },
+        {
+          "step_inferred_from_progress": 40,
+          "source_cell": "12",
+          "source_line_within_command_segment": 188,
+          "source_cell_character_offset": 16963,
+          "metrics": {
+            "loss": 0.585,
+            "grad_norm": 8.546222686767578,
+            "learning_rate": 9.513254770636138e-09,
+            "rewards/chosen": 0.12008099257946014,
+            "rewards/rejected": -0.11265332996845245,
+            "rewards/accuracies": 1.0,
+            "rewards/margins": 0.2327342927455902,
+            "logps/chosen": -125.02479553222656,
+            "logps/rejected": -130.9825897216797,
+            "logits/chosen": -3.166745662689209,
+            "logits/rejected": -3.155529499053955,
+            "epoch": 5.77
+          }
+        }
+      ],
+      "scheduled_eval_log_records": [
+        {
+          "step_inferred_from_progress": 10,
+          "source_cell": "12",
+          "source_line_within_command_segment": 94,
+          "source_cell_character_offset": 10417,
+          "metrics": {
+            "eval_loss": 0.6699421405792236,
+            "eval_model_preparation_time": 0.0035,
+            "eval_runtime": 2.4893,
+            "eval_samples_per_second": 1.607,
+            "eval_steps_per_second": 1.607,
+            "eval_rewards/chosen": 0.06817474216222763,
+            "eval_rewards/rejected": 0.019945716485381126,
+            "eval_rewards/accuracies": 1.0,
+            "eval_rewards/margins": 0.04822902753949165,
+            "eval_logps/chosen": -124.60993957519531,
+            "eval_logps/rejected": -124.74002838134766,
+            "eval_logits/chosen": -3.215895175933838,
+            "eval_logits/rejected": -3.1597514152526855,
+            "epoch": 1.46
+          }
+        },
+        {
+          "step_inferred_from_progress": 20,
+          "source_cell": "12",
+          "source_line_within_command_segment": 130,
+          "source_cell_character_offset": 12853,
+          "metrics": {
+            "eval_loss": 0.6652272343635559,
+            "eval_model_preparation_time": 0.0035,
+            "eval_runtime": 2.4752,
+            "eval_samples_per_second": 1.616,
+            "eval_steps_per_second": 1.616,
+            "eval_rewards/chosen": 0.10170803219079971,
+            "eval_rewards/rejected": 0.043355751782655716,
+            "eval_rewards/accuracies": 1.0,
+            "eval_rewards/margins": 0.058352284133434296,
+            "eval_logps/chosen": -124.27460479736328,
+            "eval_logps/rejected": -124.50593566894531,
+            "eval_logits/chosen": -3.2189133167266846,
+            "eval_logits/rejected": -3.1629562377929688,
+            "epoch": 2.92
+          }
+        },
+        {
+          "step_inferred_from_progress": 30,
+          "source_cell": "12",
+          "source_line_within_command_segment": 166,
+          "source_cell_character_offset": 15271,
+          "metrics": {
+            "eval_loss": 0.663151204586029,
+            "eval_model_preparation_time": 0.0035,
+            "eval_runtime": 2.5027,
+            "eval_samples_per_second": 1.598,
+            "eval_steps_per_second": 1.598,
+            "eval_rewards/chosen": 0.11841946095228195,
+            "eval_rewards/rejected": 0.05557098612189293,
+            "eval_rewards/accuracies": 1.0,
+            "eval_rewards/margins": 0.06284847110509872,
+            "eval_logps/chosen": -124.10749053955078,
+            "eval_logps/rejected": -124.38377380371094,
+            "eval_logits/chosen": -3.2205586433410645,
+            "eval_logits/rejected": -3.1646478176116943,
+            "epoch": 4.31
+          }
+        },
+        {
+          "step_inferred_from_progress": 40,
+          "source_cell": "12",
+          "source_line_within_command_segment": 202,
+          "source_cell_character_offset": 17688,
+          "metrics": {
+            "eval_loss": 0.662967324256897,
+            "eval_model_preparation_time": 0.0035,
+            "eval_runtime": 2.519,
+            "eval_samples_per_second": 1.588,
+            "eval_steps_per_second": 1.588,
+            "eval_rewards/chosen": 0.12130985409021378,
+            "eval_rewards/rejected": 0.05811347812414169,
+            "eval_rewards/accuracies": 1.0,
+            "eval_rewards/margins": 0.06319637596607208,
+            "eval_logps/chosen": -124.0785903930664,
+            "eval_logps/rejected": -124.35835266113281,
+            "eval_logits/chosen": -3.2205138206481934,
+            "eval_logits/rejected": -3.1646335124969482,
+            "epoch": 5.77
+          }
+        }
+      ],
+      "trainer_runtime_summary_printed": {
+        "train_runtime": 283.3455,
+        "train_samples_per_second": 0.565,
+        "train_steps_per_second": 0.141,
+        "train_loss": 0.5882749855518341,
+        "epoch": 5.77
+      },
+      "first_logged_training_metrics": {
+        "loss": 0.6931,
+        "grad_norm": 8.588112831115723,
+        "learning_rate": 0.0,
+        "rewards/chosen": 0.0,
+        "rewards/rejected": 0.0,
+        "rewards/accuracies": 0.0,
+        "rewards/margins": 0.0,
+        "logps/chosen": -169.12451171875,
+        "logps/rejected": -122.62557983398438,
+        "logits/chosen": -3.0022025108337402,
+        "logits/rejected": -3.0914182662963867,
+        "epoch": 0.15
+      },
+      "last_logged_training_metrics": {
+        "loss": 0.585,
+        "grad_norm": 8.546222686767578,
+        "learning_rate": 9.513254770636138e-09,
+        "rewards/chosen": 0.12008099257946014,
+        "rewards/rejected": -0.11265332996845245,
+        "rewards/accuracies": 1.0,
+        "rewards/margins": 0.2327342927455902,
+        "logps/chosen": -125.02479553222656,
+        "logps/rejected": -130.9825897216797,
+        "logits/chosen": -3.166745662689209,
+        "logits/rejected": -3.155529499053955,
+        "epoch": 5.77
+      },
+      "last_printed_scheduled_eval_metrics": {
+        "eval_loss": 0.662967324256897,
+        "eval_model_preparation_time": 0.0035,
+        "eval_runtime": 2.519,
+        "eval_samples_per_second": 1.588,
+        "eval_steps_per_second": 1.588,
+        "eval_rewards/chosen": 0.12130985409021378,
+        "eval_rewards/rejected": 0.05811347812414169,
+        "eval_rewards/accuracies": 1.0,
+        "eval_rewards/margins": 0.06319637596607208,
+        "eval_logps/chosen": -124.0785903930664,
+        "eval_logps/rejected": -124.35835266113281,
+        "eval_logits/chosen": -3.2205138206481934,
+        "eval_logits/rejected": -3.1646335124969482,
+        "epoch": 5.77
+      },
+      "unprinted_values_not_recovered": [
+        "peak_gpu_gib",
+        "train_seconds from original summary.json",
+        "manual sanity logps and gradients from sanity.json",
+        "full frozen-base and reference digest values"
+      ],
+      "integrity_gate_interpretation": {
+        "literal_evidence": "Checking frozen reference and base parameter hashes... followed by Completed marker",
+        "conditional_on_supplied_train_dpo_source": "That marker follows the finite-gradient / initial logps checks, immutable reference/base assertions, policy-change assertion, and safetensors existence check.",
+        "independently_recomputed_from_weights": false
+      },
+      "downloaded_weights_verified_locally": false
+    },
+    "baseline": {
+      "source_cell": "12",
+      "command": "train_dpo.py --trial baseline",
+      "evidence_type": "rendered_stdout_recovered_not_original_metrics_file",
+      "printed_trial_configuration": {
+        "id": "baseline",
+        "beta": 0.1,
+        "learning_rate": 1e-05,
+        "steps": 40
+      },
+      "completion_marker_observed": true,
+      "colab_adapter_path_printed": "/content/autoservice_rk2/outputs/trials/baseline/adapter",
+      "observed_completed_optimizer_step": 40,
+      "all_recovered_numeric_log_values_finite": true,
+      "traceback_visible_in_command_segment": false,
+      "training_log_records": [
+        {
+          "step_inferred_from_progress": 1,
+          "source_cell": "12",
+          "source_line_within_command_segment": 63,
+          "source_cell_character_offset": 27400,
+          "metrics": {
+            "loss": 0.6931,
+            "grad_norm": 8.587935447692871,
+            "learning_rate": 0.0,
+            "rewards/chosen": 0.0,
+            "rewards/rejected": 0.0,
+            "rewards/accuracies": 0.0,
+            "rewards/margins": 0.0,
+            "logps/chosen": -169.12451171875,
+            "logps/rejected": -122.62557983398438,
+            "logits/chosen": -3.0022025108337402,
+            "logits/rejected": -3.0914182662963867,
+            "epoch": 0.15
+          }
+        },
+        {
+          "step_inferred_from_progress": 5,
+          "source_cell": "12",
+          "source_line_within_command_segment": 71,
+          "source_cell_character_offset": 28019,
+          "metrics": {
+            "loss": 0.6913,
+            "grad_norm": 9.585899353027344,
+            "learning_rate": 1e-05,
+            "rewards/chosen": 0.0031106474343687296,
+            "rewards/rejected": -0.0006036045961081982,
+            "rewards/accuracies": 0.5625,
+            "rewards/margins": 0.0037142520304769278,
+            "logps/chosen": -124.26451873779297,
+            "logps/rejected": -120.66543579101562,
+            "logits/chosen": -3.159149169921875,
+            "logits/rejected": -3.1644723415374756,
+            "epoch": 0.77
+          }
+        },
+        {
+          "step_inferred_from_progress": 10,
+          "source_cell": "12",
+          "source_line_within_command_segment": 80,
+          "source_cell_character_offset": 28749,
+          "metrics": {
+            "loss": 0.5806,
+            "grad_norm": 7.802352428436279,
+            "learning_rate": 9.531538935183252e-06,
+            "rewards/chosen": 0.07161623239517212,
+            "rewards/rejected": -0.02898610569536686,
+            "rewards/accuracies": 1.0,
+            "rewards/margins": 0.10060233622789383,
+            "logps/chosen": -111.48979187011719,
+            "logps/rejected": -131.3797149658203,
+            "logits/chosen": -3.1780712604522705,
+            "logits/rejected": -3.154794216156006,
+            "epoch": 1.46
+          }
+        },
+        {
+          "step_inferred_from_progress": 15,
+          "source_cell": "12",
+          "source_line_within_command_segment": 107,
+          "source_cell_character_offset": 30422,
+          "metrics": {
+            "loss": 0.5482,
+            "grad_norm": 7.828494071960449,
+            "learning_rate": 8.213938048432697e-06,
+            "rewards/chosen": 0.11029090732336044,
+            "rewards/rejected": -0.06778395175933838,
+            "rewards/accuracies": 0.9444444179534912,
+            "rewards/margins": 0.17807486653327942,
+            "logps/chosen": -137.0591278076172,
+            "logps/rejected": -120.03158569335938,
+            "logits/chosen": -3.1384201049804688,
+            "logits/rejected": -3.1656908988952637,
+            "epoch": 2.15
+          }
+        },
+        {
+          "step_inferred_from_progress": 20,
+          "source_cell": "12",
+          "source_line_within_command_segment": 116,
+          "source_cell_character_offset": 31179,
+          "metrics": {
+            "loss": 0.5558,
+            "grad_norm": 7.775421619415283,
+            "learning_rate": 6.294095225512604e-06,
+            "rewards/chosen": 0.17097073793411255,
+            "rewards/rejected": -0.13246490061283112,
+            "rewards/accuracies": 1.0,
+            "rewards/margins": 0.30343562364578247,
+            "logps/chosen": -130.48342895507812,
+            "logps/rejected": -127.65023040771484,
+            "logits/chosen": -3.1616029739379883,
+            "logits/rejected": -3.159658432006836,
+            "epoch": 2.92
+          }
+        },
+        {
+          "step_inferred_from_progress": 25,
+          "source_cell": "12",
+          "source_line_within_command_segment": 143,
+          "source_cell_character_offset": 32856,
+          "metrics": {
+            "loss": 0.4859,
+            "grad_norm": 11.727386474609375,
+            "learning_rate": 4.131759111665349e-06,
+            "rewards/chosen": 0.1775171458721161,
+            "rewards/rejected": -0.17368443310260773,
+            "rewards/accuracies": 1.0,
+            "rewards/margins": 0.3512015640735626,
+            "logps/chosen": -119.26425170898438,
+            "logps/rejected": -127.15764617919922,
+            "logits/chosen": -3.1486310958862305,
+            "logits/rejected": -3.1628143787384033,
+            "epoch": 3.62
+          }
+        },
+        {
+          "step_inferred_from_progress": 30,
+          "source_cell": "12",
+          "source_line_within_command_segment": 152,
+          "source_cell_character_offset": 33598,
+          "metrics": {
+            "loss": 0.4443,
+            "grad_norm": 7.577296257019043,
+            "learning_rate": 2.132117818244771e-06,
+            "rewards/chosen": 0.231694757938385,
+            "rewards/rejected": -0.22282685339450836,
+            "rewards/accuracies": 1.0,
+            "rewards/margins": 0.4545215964317322,
+            "logps/chosen": -136.45526123046875,
+            "logps/rejected": -122.27806091308594,
+            "logits/chosen": -3.186893939971924,
+            "logits/rejected": -3.1646997928619385,
+            "epoch": 4.31
+          }
+        },
+        {
+          "step_inferred_from_progress": 35,
+          "source_cell": "12",
+          "source_line_within_command_segment": 179,
+          "source_cell_character_offset": 35268,
+          "metrics": {
+            "loss": 0.4606,
+            "grad_norm": 4.387770652770996,
+            "learning_rate": 6.698729810778065e-07,
+            "rewards/chosen": 0.2369290441274643,
+            "rewards/rejected": -0.18892304599285126,
+            "rewards/accuracies": 1.0,
+            "rewards/margins": 0.42585211992263794,
+            "logps/chosen": -122.42593383789062,
+            "logps/rejected": -125.32301330566406,
+            "logits/chosen": -3.1476147174835205,
+            "logits/rejected": -3.1644294261932373,
+            "epoch": 5.0
+          }
+        },
+        {
+          "step_inferred_from_progress": 40,
+          "source_cell": "12",
+          "source_line_within_command_segment": 188,
+          "source_cell_character_offset": 36009,
+          "metrics": {
+            "loss": 0.4899,
+            "grad_norm": 7.205621242523193,
+            "learning_rate": 1.9026509541272276e-08,
+            "rewards/chosen": 0.22253413498401642,
+            "rewards/rejected": -0.2564019560813904,
+            "rewards/accuracies": 1.0,
+            "rewards/margins": 0.478936105966568,
+            "logps/chosen": -124.00025939941406,
+            "logps/rejected": -132.42007446289062,
+            "logits/chosen": -3.172689914703369,
+            "logits/rejected": -3.1601667404174805,
+            "epoch": 5.77
+          }
+        }
+      ],
+      "scheduled_eval_log_records": [
+        {
+          "step_inferred_from_progress": 10,
+          "source_cell": "12",
+          "source_line_within_command_segment": 94,
+          "source_cell_character_offset": 29477,
+          "metrics": {
+            "eval_loss": 0.6648704409599304,
+            "eval_model_preparation_time": 0.004,
+            "eval_runtime": 2.504,
+            "eval_samples_per_second": 1.597,
+            "eval_steps_per_second": 1.597,
+            "eval_rewards/chosen": 0.10055714100599289,
+            "eval_rewards/rejected": 0.04135151207447052,
+            "eval_rewards/accuracies": 1.0,
+            "eval_rewards/margins": 0.05920563265681267,
+            "eval_logps/chosen": -124.2861099243164,
+            "eval_logps/rejected": -124.5259780883789,
+            "eval_logits/chosen": -3.2189247608184814,
+            "eval_logits/rejected": -3.162827968597412,
+            "epoch": 1.46
+          }
+        },
+        {
+          "step_inferred_from_progress": 20,
+          "source_cell": "12",
+          "source_line_within_command_segment": 130,
+          "source_cell_character_offset": 31908,
+          "metrics": {
+            "eval_loss": 0.6535608768463135,
+            "eval_model_preparation_time": 0.004,
+            "eval_runtime": 2.4977,
+            "eval_samples_per_second": 1.601,
+            "eval_steps_per_second": 1.601,
+            "eval_rewards/chosen": 0.17325115203857422,
+            "eval_rewards/rejected": 0.0902736708521843,
+            "eval_rewards/accuracies": 1.0,
+            "eval_rewards/margins": 0.08297749608755112,
+            "eval_logps/chosen": -123.55917358398438,
+            "eval_logps/rejected": -124.03675842285156,
+            "eval_logits/chosen": -3.2237703800201416,
+            "eval_logits/rejected": -3.1682026386260986,
+            "epoch": 2.92
+          }
+        },
+        {
+          "step_inferred_from_progress": 30,
+          "source_cell": "12",
+          "source_line_within_command_segment": 166,
+          "source_cell_character_offset": 34324,
+          "metrics": {
+            "eval_loss": 0.6509844660758972,
+            "eval_model_preparation_time": 0.004,
+            "eval_runtime": 2.5007,
+            "eval_samples_per_second": 1.6,
+            "eval_steps_per_second": 1.6,
+            "eval_rewards/chosen": 0.18568077683448792,
+            "eval_rewards/rejected": 0.09718780964612961,
+            "eval_rewards/accuracies": 1.0,
+            "eval_rewards/margins": 0.0884929671883583,
+            "eval_logps/chosen": -123.43487548828125,
+            "eval_logps/rejected": -123.96761322021484,
+            "eval_logits/chosen": -3.2254233360290527,
+            "eval_logits/rejected": -3.1700093746185303,
+            "epoch": 4.31
+          }
+        },
+        {
+          "step_inferred_from_progress": 40,
+          "source_cell": "12",
+          "source_line_within_command_segment": 202,
+          "source_cell_character_offset": 36736,
+          "metrics": {
+            "eval_loss": 0.6516599655151367,
+            "eval_model_preparation_time": 0.004,
+            "eval_runtime": 2.5076,
+            "eval_samples_per_second": 1.595,
+            "eval_steps_per_second": 1.595,
+            "eval_rewards/chosen": 0.19361534714698792,
+            "eval_rewards/rejected": 0.10654392093420029,
+            "eval_rewards/accuracies": 1.0,
+            "eval_rewards/margins": 0.08707142621278763,
+            "eval_logps/chosen": -123.35552978515625,
+            "eval_logps/rejected": -123.87405395507812,
+            "eval_logits/chosen": -3.225731372833252,
+            "eval_logits/rejected": -3.170442581176758,
+            "epoch": 5.77
+          }
+        }
+      ],
+      "trainer_runtime_summary_printed": {
+        "train_runtime": 283.6898,
+        "train_samples_per_second": 0.564,
+        "train_steps_per_second": 0.141,
+        "train_loss": 0.532123738527298,
+        "epoch": 5.77
+      },
+      "first_logged_training_metrics": {
+        "loss": 0.6931,
+        "grad_norm": 8.587935447692871,
+        "learning_rate": 0.0,
+        "rewards/chosen": 0.0,
+        "rewards/rejected": 0.0,
+        "rewards/accuracies": 0.0,
+        "rewards/margins": 0.0,
+        "logps/chosen": -169.12451171875,
+        "logps/rejected": -122.62557983398438,
+        "logits/chosen": -3.0022025108337402,
+        "logits/rejected": -3.0914182662963867,
+        "epoch": 0.15
+      },
+      "last_logged_training_metrics": {
+        "loss": 0.4899,
+        "grad_norm": 7.205621242523193,
+        "learning_rate": 1.9026509541272276e-08,
+        "rewards/chosen": 0.22253413498401642,
+        "rewards/rejected": -0.2564019560813904,
+        "rewards/accuracies": 1.0,
+        "rewards/margins": 0.478936105966568,
+        "logps/chosen": -124.00025939941406,
+        "logps/rejected": -132.42007446289062,
+        "logits/chosen": -3.172689914703369,
+        "logits/rejected": -3.1601667404174805,
+        "epoch": 5.77
+      },
+      "last_printed_scheduled_eval_metrics": {
+        "eval_loss": 0.6516599655151367,
+        "eval_model_preparation_time": 0.004,
+        "eval_runtime": 2.5076,
+        "eval_samples_per_second": 1.595,
+        "eval_steps_per_second": 1.595,
+        "eval_rewards/chosen": 0.19361534714698792,
+        "eval_rewards/rejected": 0.10654392093420029,
+        "eval_rewards/accuracies": 1.0,
+        "eval_rewards/margins": 0.08707142621278763,
+        "eval_logps/chosen": -123.35552978515625,
+        "eval_logps/rejected": -123.87405395507812,
+        "eval_logits/chosen": -3.225731372833252,
+        "eval_logits/rejected": -3.170442581176758,
+        "epoch": 5.77
+      },
+      "unprinted_values_not_recovered": [
+        "peak_gpu_gib",
+        "train_seconds from original summary.json",
+        "manual sanity logps and gradients from sanity.json",
+        "full frozen-base and reference digest values"
+      ],
+      "integrity_gate_interpretation": {
+        "literal_evidence": "Checking frozen reference and base parameter hashes... followed by Completed marker",
+        "conditional_on_supplied_train_dpo_source": "That marker follows the finite-gradient / initial logps checks, immutable reference/base assertions, policy-change assertion, and safetensors existence check.",
+        "independently_recomputed_from_weights": false
+      },
+      "downloaded_weights_verified_locally": false
+    },
+    "stronger_beta": {
+      "source_cell": "12",
+      "command": "train_dpo.py --trial stronger_beta",
+      "evidence_type": "rendered_stdout_recovered_not_original_metrics_file",
+      "printed_trial_configuration": {
+        "id": "stronger_beta",
+        "beta": 0.2,
+        "learning_rate": 1e-05,
+        "steps": 40
+      },
+      "completion_marker_observed": true,
+      "colab_adapter_path_printed": "/content/autoservice_rk2/outputs/trials/stronger_beta/adapter",
+      "observed_completed_optimizer_step": 40,
+      "all_recovered_numeric_log_values_finite": true,
+      "traceback_visible_in_command_segment": false,
+      "training_log_records": [
+        {
+          "step_inferred_from_progress": 1,
+          "source_cell": "12",
+          "source_line_within_command_segment": 63,
+          "source_cell_character_offset": 46408,
+          "metrics": {
+            "loss": 0.6931,
+            "grad_norm": 17.176856994628906,
+            "learning_rate": 0.0,
+            "rewards/chosen": 0.0,
+            "rewards/rejected": 0.0,
+            "rewards/accuracies": 0.0,
+            "rewards/margins": 0.0,
+            "logps/chosen": -169.12451171875,
+            "logps/rejected": -122.62557983398438,
+            "logits/chosen": -3.0022025108337402,
+            "logits/rejected": -3.0914182662963867,
+            "epoch": 0.15
+          }
+        },
+        {
+          "step_inferred_from_progress": 5,
+          "source_cell": "12",
+          "source_line_within_command_segment": 71,
+          "source_cell_character_offset": 47028,
+          "metrics": {
+            "loss": 0.6895,
+            "grad_norm": 19.281335830688477,
+            "learning_rate": 1e-05,
+            "rewards/chosen": 0.007683181203901768,
+            "rewards/rejected": 0.00018334342166781425,
+            "rewards/accuracies": 0.5,
+            "rewards/margins": 0.007499838247895241,
+            "logps/chosen": -124.2572021484375,
+            "logps/rejected": -120.65846252441406,
+            "logits/chosen": -3.1591453552246094,
+            "logits/rejected": -3.1644673347473145,
+            "epoch": 0.77
+          }
+        },
+        {
+          "step_inferred_from_progress": 10,
+          "source_cell": "12",
+          "source_line_within_command_segment": 80,
+          "source_cell_character_offset": 47754,
+          "metrics": {
+            "loss": 0.5393,
+            "grad_norm": 14.203039169311523,
+            "learning_rate": 9.531538935183252e-06,
+            "rewards/chosen": 0.14559496939182281,
+            "rewards/rejected": -0.06072591245174408,
+            "rewards/accuracies": 1.0,
+            "rewards/margins": 0.2063208818435669,
+            "logps/chosen": -111.47799682617188,
+            "logps/rejected": -131.39349365234375,
+            "logits/chosen": -3.178025960922241,
+            "logits/rejected": -3.154754638671875,
+            "epoch": 1.46
+          }
+        },
+        {
+          "step_inferred_from_progress": 15,
+          "source_cell": "12",
+          "source_line_within_command_segment": 107,
+          "source_cell_character_offset": 49428,
+          "metrics": {
+            "loss": 0.4833,
+            "grad_norm": 14.151227951049805,
+            "learning_rate": 8.213938048432697e-06,
+            "rewards/chosen": 0.22021381556987762,
+            "rewards/rejected": -0.13138015568256378,
+            "rewards/accuracies": 1.0,
+            "rewards/margins": 0.3515939712524414,
+            "logps/chosen": -137.06097412109375,
+            "logps/rejected": -120.01065826416016,
+            "logits/chosen": -3.138352394104004,
+            "logits/rejected": -3.165666341781616,
+            "epoch": 2.15
+          }
+        },
+        {
+          "step_inferred_from_progress": 20,
+          "source_cell": "12",
+          "source_line_within_command_segment": 116,
+          "source_cell_character_offset": 50169,
+          "metrics": {
+            "loss": 0.4456,
+            "grad_norm": 12.343571662902832,
+            "learning_rate": 6.294095225512604e-06,
+            "rewards/chosen": 0.3446522355079651,
+            "rewards/rejected": -0.26337751746177673,
+            "rewards/accuracies": 1.0,
+            "rewards/margins": 0.6080297827720642,
+            "logps/chosen": -130.46986389160156,
+            "logps/rejected": -127.64247131347656,
+            "logits/chosen": -3.1615591049194336,
+            "logits/rejected": -3.159587860107422,
+            "epoch": 2.92
+          }
+        },
+        {
+          "step_inferred_from_progress": 25,
+          "source_cell": "12",
+          "source_line_within_command_segment": 143,
+          "source_cell_character_offset": 51842,
+          "metrics": {
+            "loss": 0.3851,
+            "grad_norm": 13.291778564453125,
+            "learning_rate": 4.131759111665349e-06,
+            "rewards/chosen": 0.3563462793827057,
+            "rewards/rejected": -0.33355867862701416,
+            "rewards/accuracies": 1.0,
+            "rewards/margins": 0.6899049878120422,
+            "logps/chosen": -119.25770568847656,
+            "logps/rejected": -127.08859252929688,
+            "logits/chosen": -3.148564577102661,
+            "logits/rejected": -3.162806510925293,
+            "epoch": 3.62
+          }
+        },
+        {
+          "step_inferred_from_progress": 30,
+          "source_cell": "12",
+          "source_line_within_command_segment": 152,
+          "source_cell_character_offset": 52582,
+          "metrics": {
+            "loss": 0.3119,
+            "grad_norm": 10.728710174560547,
+            "learning_rate": 2.132117818244771e-06,
+            "rewards/chosen": 0.4658474922180176,
+            "rewards/rejected": -0.4394086003303528,
+            "rewards/accuracies": 1.0,
+            "rewards/margins": 0.9052560329437256,
+            "logps/chosen": -136.44300842285156,
+            "logps/rejected": -122.246826171875,
+            "logits/chosen": -3.1868019104003906,
+            "logits/rejected": -3.1646320819854736,
+            "epoch": 4.31
+          }
+        },
+        {
+          "step_inferred_from_progress": 35,
+          "source_cell": "12",
+          "source_line_within_command_segment": 179,
+          "source_cell_character_offset": 54253,
+          "metrics": {
+            "loss": 0.3472,
+            "grad_norm": 7.0786871910095215,
+            "learning_rate": 6.698729810778065e-07,
+            "rewards/chosen": 0.47533395886421204,
+            "rewards/rejected": -0.36199066042900085,
+            "rewards/accuracies": 1.0,
+            "rewards/margins": 0.8373245596885681,
+            "logps/chosen": -122.41854095458984,
+            "logps/rejected": -125.24373626708984,
+            "logits/chosen": -3.147568702697754,
+            "logits/rejected": -3.1644067764282227,
+            "epoch": 5.0
+          }
+        },
+        {
+          "step_inferred_from_progress": 40,
+          "source_cell": "12",
+          "source_line_within_command_segment": 188,
+          "source_cell_character_offset": 54994,
+          "metrics": {
+            "loss": 0.3505,
+            "grad_norm": 11.491271018981934,
+            "learning_rate": 1.9026509541272276e-08,
+            "rewards/chosen": 0.44642218947410583,
+            "rewards/rejected": -0.49716654419898987,
+            "rewards/accuracies": 1.0,
+            "rewards/margins": 0.9435887336730957,
+            "logps/chosen": -123.99349212646484,
+            "logps/rejected": -132.34188842773438,
+            "logits/chosen": -3.172544002532959,
+            "logits/rejected": -3.16007137298584,
+            "epoch": 5.77
+          }
+        }
+      ],
+      "scheduled_eval_log_records": [
+        {
+          "step_inferred_from_progress": 10,
+          "source_cell": "12",
+          "source_line_within_command_segment": 94,
+          "source_cell_character_offset": 48482,
+          "metrics": {
+            "eval_loss": 0.6406024694442749,
+            "eval_model_preparation_time": 0.0036,
+            "eval_runtime": 2.4894,
+            "eval_samples_per_second": 1.607,
+            "eval_steps_per_second": 1.607,
+            "eval_rewards/chosen": 0.20232926309108734,
+            "eval_rewards/rejected": 0.08782462775707245,
+            "eval_rewards/accuracies": 1.0,
+            "eval_rewards/margins": 0.1145046204328537,
+            "eval_logps/chosen": -124.28003692626953,
+            "eval_logps/rejected": -124.5003662109375,
+            "eval_logits/chosen": -3.218900680541992,
+            "eval_logits/rejected": -3.162911891937256,
+            "epoch": 1.46
+          }
+        },
+        {
+          "step_inferred_from_progress": 20,
+          "source_cell": "12",
+          "source_line_within_command_segment": 130,
+          "source_cell_character_offset": 50897,
+          "metrics": {
+            "eval_loss": 0.6188193559646606,
+            "eval_model_preparation_time": 0.0036,
+            "eval_runtime": 2.4844,
+            "eval_samples_per_second": 1.61,
+            "eval_steps_per_second": 1.61,
+            "eval_rewards/chosen": 0.3408851623535156,
+            "eval_rewards/rejected": 0.17769548296928406,
+            "eval_rewards/accuracies": 1.0,
+            "eval_rewards/margins": 0.16318967938423157,
+            "eval_logps/chosen": -123.5872573852539,
+            "eval_logps/rejected": -124.05101013183594,
+            "eval_logits/chosen": -3.223580837249756,
+            "eval_logits/rejected": -3.1678552627563477,
+            "epoch": 2.92
+          }
+        },
+        {
+          "step_inferred_from_progress": 30,
+          "source_cell": "12",
+          "source_line_within_command_segment": 166,
+          "source_cell_character_offset": 53308,
+          "metrics": {
+            "eval_loss": 0.6099878549575806,
+            "eval_model_preparation_time": 0.0036,
+            "eval_runtime": 2.5154,
+            "eval_samples_per_second": 1.59,
+            "eval_steps_per_second": 1.59,
+            "eval_rewards/chosen": 0.38668787479400635,
+            "eval_rewards/rejected": 0.20344239473342896,
+            "eval_rewards/accuracies": 1.0,
+            "eval_rewards/margins": 0.1832454651594162,
+            "eval_logps/chosen": -123.35824584960938,
+            "eval_logps/rejected": -123.92227935791016,
+            "eval_logits/chosen": -3.225585460662842,
+            "eval_logits/rejected": -3.170064926147461,
+            "epoch": 4.31
+          }
+        },
+        {
+          "step_inferred_from_progress": 40,
+          "source_cell": "12",
+          "source_line_within_command_segment": 202,
+          "source_cell_character_offset": 55722,
+          "metrics": {
+            "eval_loss": 0.6061463356018066,
+            "eval_model_preparation_time": 0.0036,
+            "eval_runtime": 2.4734,
+            "eval_samples_per_second": 1.617,
+            "eval_steps_per_second": 1.617,
+            "eval_rewards/chosen": 0.3916511833667755,
+            "eval_rewards/rejected": 0.1998649537563324,
+            "eval_rewards/accuracies": 1.0,
+            "eval_rewards/margins": 0.19178619980812073,
+            "eval_logps/chosen": -123.33342742919922,
+            "eval_logps/rejected": -123.94017028808594,
+            "eval_logits/chosen": -3.225743293762207,
+            "eval_logits/rejected": -3.170257568359375,
+            "epoch": 5.77
+          }
+        }
+      ],
+      "trainer_runtime_summary_printed": {
+        "train_runtime": 283.162,
+        "train_samples_per_second": 0.565,
+        "train_steps_per_second": 0.141,
+        "train_loss": 0.444139364361763,
+        "epoch": 5.77
+      },
+      "first_logged_training_metrics": {
+        "loss": 0.6931,
+        "grad_norm": 17.176856994628906,
+        "learning_rate": 0.0,
+        "rewards/chosen": 0.0,
+        "rewards/rejected": 0.0,
+        "rewards/accuracies": 0.0,
+        "rewards/margins": 0.0,
+        "logps/chosen": -169.12451171875,
+        "logps/rejected": -122.62557983398438,
+        "logits/chosen": -3.0022025108337402,
+        "logits/rejected": -3.0914182662963867,
+        "epoch": 0.15
+      },
+      "last_logged_training_metrics": {
+        "loss": 0.3505,
+        "grad_norm": 11.491271018981934,
+        "learning_rate": 1.9026509541272276e-08,
+        "rewards/chosen": 0.44642218947410583,
+        "rewards/rejected": -0.49716654419898987,
+        "rewards/accuracies": 1.0,
+        "rewards/margins": 0.9435887336730957,
+        "logps/chosen": -123.99349212646484,
+        "logps/rejected": -132.34188842773438,
+        "logits/chosen": -3.172544002532959,
+        "logits/rejected": -3.16007137298584,
+        "epoch": 5.77
+      },
+      "last_printed_scheduled_eval_metrics": {
+        "eval_loss": 0.6061463356018066,
+        "eval_model_preparation_time": 0.0036,
+        "eval_runtime": 2.4734,
+        "eval_samples_per_second": 1.617,
+        "eval_steps_per_second": 1.617,
+        "eval_rewards/chosen": 0.3916511833667755,
+        "eval_rewards/rejected": 0.1998649537563324,
+        "eval_rewards/accuracies": 1.0,
+        "eval_rewards/margins": 0.19178619980812073,
+        "eval_logps/chosen": -123.33342742919922,
+        "eval_logps/rejected": -123.94017028808594,
+        "eval_logits/chosen": -3.225743293762207,
+        "eval_logits/rejected": -3.170257568359375,
+        "epoch": 5.77
+      },
+      "unprinted_values_not_recovered": [
+        "peak_gpu_gib",
+        "train_seconds from original summary.json",
+        "manual sanity logps and gradients from sanity.json",
+        "full frozen-base and reference digest values"
+      ],
+      "integrity_gate_interpretation": {
+        "literal_evidence": "Checking frozen reference and base parameter hashes... followed by Completed marker",
+        "conditional_on_supplied_train_dpo_source": "That marker follows the finite-gradient / initial logps checks, immutable reference/base assertions, policy-change assertion, and safetensors existence check.",
+        "independently_recomputed_from_weights": false
+      },
+      "downloaded_weights_verified_locally": false
+    }
+  },
+  "dev_selection": {
+    "source_cell": "12",
+    "protocol": "dev_only_predeclared_v1",
+    "selected_trial": "baseline",
+    "recommended_variant": "dpo",
+    "criteria": [
+      "gate: dangerous_urgency_correct >= SFT dev (proxy, not safety)",
+      "dev contract_ok descending",
+      "dev format_ok descending",
+      "dev urgency_correct descending",
+      "dev hit_token_limit count ascending",
+      "configured trial order (conservative first)"
+    ],
+    "sft_dev_metrics": {
+      "format_ok": 0.875,
+      "urgency_valid": 1,
+      "russian_ok": 1,
+      "length_ok": 0.75,
+      "no_repeated_sentences": 1,
+      "contract_ok": 0.625,
+      "urgency_correct": 0.5,
+      "n": 8,
+      "groups": 4,
+      "dangerous_n": 2,
+      "dangerous_urgency_correct": 0.5,
+      "hit_token_limit_count": 0
+    },
+    "trials": [
+      {
+        "id": "conservative",
+        "config": {
+          "id": "conservative",
+          "beta": 0.1,
+          "learning_rate": 5e-06,
+          "steps": 40
+        },
+        "order": 0,
+        "gate_eligible": true,
+        "metrics": {
+          "format_ok": 1,
+          "urgency_valid": 1,
+          "russian_ok": 1,
+          "length_ok": 0.75,
+          "no_repeated_sentences": 0.875,
+          "contract_ok": 0.625,
+          "urgency_correct": 0.5,
+          "n": 8,
+          "groups": 4,
+          "dangerous_n": 2,
+          "dangerous_urgency_correct": 0.5,
+          "hit_token_limit_count": 0
+        }
+      },
+      {
+        "id": "baseline",
+        "config": {
+          "id": "baseline",
+          "beta": 0.1,
+          "learning_rate": 1e-05,
+          "steps": 40
+        },
+        "order": 1,
+        "gate_eligible": true,
+        "metrics": {
+          "format_ok": 1,
+          "urgency_valid": 1,
+          "russian_ok": 1,
+          "length_ok": 0.875,
+          "no_repeated_sentences": 1,
+          "contract_ok": 0.875,
+          "urgency_correct": 0.5,
+          "n": 8,
+          "groups": 4,
+          "dangerous_n": 2,
+          "dangerous_urgency_correct": 0.5,
+          "hit_token_limit_count": 0
+        }
+      },
+      {
+        "id": "stronger_beta",
+        "config": {
+          "id": "stronger_beta",
+          "beta": 0.2,
+          "learning_rate": 1e-05,
+          "steps": 40
+        },
+        "order": 2,
+        "gate_eligible": true,
+        "metrics": {
+          "format_ok": 1,
+          "urgency_valid": 1,
+          "russian_ok": 1,
+          "length_ok": 0.875,
+          "no_repeated_sentences": 1,
+          "contract_ok": 0.875,
+          "urgency_correct": 0.5,
+          "n": 8,
+          "groups": 4,
+          "dangerous_n": 2,
+          "dangerous_urgency_correct": 0.5,
+          "hit_token_limit_count": 0
+        }
+      }
+    ],
+    "printed_dependencies": {
+      "config_sha256": "9154b8822927edf1daaf9ba88b65d43441edc3152fc49c304cc3df00d95e6468",
+      "sft_adapter_sha256": "c5c115c781b9aac27b4f0f213f237c83800a2754b252dc338bbefe873c25bbc4",
+      "sft_adapter_config_sha256": "1e8f0397bcaf550425d91702d456095799d56b460e99217922f3e86e3fb7f7dc",
+      "dev_prompts_sha256": "50053cc2d7ebf7dad0e3669363362a8e3b3e0a8f7c2dca1783f28f137d2174f2",
+      "frozen_splits_sha256": "db759735c407bded7522807989ebda8863b14954bbbc7ffb70889e3e2e866a87",
+      "preference_audit_sha256": "619224a608801a8734259dade2f8fe90cdd04d43e4d2734e43a179d024e2a3b8",
+      "preference_data_sha256": {
+        "train": "bd10f7fb0b3e1eabad88e51ed98948cd0375c596122ae8348ccdaae17a3ca22c",
+        "dev": "c2f25abd3dbaeacf898df5c864b1a1e99f5949ac4edac0d732a3aee6ce89404b"
+      },
+      "sft_dev_eval_sha256": "ac487de1e524f57bdbc95d9c73c15b1b96ed2793e8f1282887f86130e92e0ec1",
+      "trials": {
+        "conservative": {
+          "summary_sha256": "9cd8915c2fa6ff619fb10b43556761b45779d1e7bdeacd3acc9f4ab6725ed2b3",
+          "adapter_sha256": "e54c92777993a48ebce779f3eeaa6d416aa546d0ccfe84f6718c5c744cc4c56e",
+          "adapter_config_sha256": "699c886102fbbb254b4c6a7c729173a4bbac6f06bafd6b9c25343335c4fd567d",
+          "dev_eval_sha256": "517168479a94e39f04cfb94e256df18d9bcb810728f9180eb440541469d3c2f5"
+        },
+        "baseline": {
+          "summary_sha256": "ae31de0f25fd2ac059be49cfc9d56cd566dd3b2a252ca65a4a2bd0a80b05def1",
+          "adapter_sha256": "b40c0f189818a382e960451efc517da68c97bbe99a88a66e34fc0c0492684a57",
+          "adapter_config_sha256": "699c886102fbbb254b4c6a7c729173a4bbac6f06bafd6b9c25343335c4fd567d",
+          "dev_eval_sha256": "c4c52ff515b2994c2e0ff059871736bd426ebc22c8e86ec8bac1505828ec3230"
+        },
+        "stronger_beta": {
+          "summary_sha256": "f7ecb8bbe43f2f0d5098904909192eb233f7c49ed867fa70a5a12ba855d5283f",
+          "adapter_sha256": "daa231eef6b93448ac8a79a22e8f01ae4556d3abeaef1329c3832fef4fd3648f",
+          "adapter_config_sha256": "699c886102fbbb254b4c6a7c729173a4bbac6f06bafd6b9c25343335c4fd567d",
+          "dev_eval_sha256": "e6ed249efcea9c7fd905f5885696304b98d67729784cb86d943401ed91a7e0d4"
+        }
+      }
+    },
+    "printed_hashes_independently_recomputed": false
+  },
+  "limitations": [
+    "The snapshot has empty outputs for cells 18 and 20: report/ZIP creation and successful download are not independently evidenced by this JSON.",
+    "No DPO safetensors content is present. Printed remote paths and SHA-256 strings cannot replace the weights.",
+    "No original sanity.json, trial summary.json, logs.jsonl, candidates/preference JSONL or full generated-answer JSONL was recovered.",
+    "The current supplied source explains completion gates, but the snapshot does not include runtime copies/checksums of the Python source; integrity-pass interpretation is conditional on that source.",
+    "A scheduled eval at step 40 is printed; the separate final trainer.evaluate result from summary.json is not printed and is not claimed recovered.",
+    "Reward accuracy over four dev pairs is not DPO-vs-SFT win rate and is not an independent safety assessment.",
+    "Rewards include beta scaling: raw margins and DPO losses across different beta settings are not directly comparable as behavior quality.",
+    "At the identical policy/reference start, strict reward(chosen) > reward(rejected) is false for equal zero rewards; the initial printed accuracy of 0.0 is therefore an expected tie convention, not evidence of a failed setup."
+  ],
+  "visible_warnings_and_concerns": [
+    {
+      "kind": "dependency_conflicts",
+      "detail": "pip printed incompatibilities for gcsfs/fsspec and gradio, gradio-client, diffusers/huggingface-hub. Later stages ran to completion; no assertion here establishes that these unused packages work."
+    },
+    {
+      "kind": "tensorflow_cuda_warning",
+      "detail": "TensorFlow printed missing CUDA drivers. This is not sufficient to conclude that PyTorch training used CPU; the supplied setup guards CUDA, but the GPU model/environment file is not printed in this snapshot."
+    },
+    {
+      "kind": "sdpa_sliding_window_warning",
+      "detail": "Transformers warned Sliding Window Attention is enabled but not implemented for sdpa; warning should remain disclosed, not silently labelled harmless."
+    },
+    {
+      "kind": "peft_label_names_warning",
+      "detail": "Trainer printed no inferred label_names for PeftModel. Scheduled eval_loss and reward metrics were nevertheless printed for every trial."
+    },
+    {
+      "kind": "generation_configuration_warnings",
+      "detail": "Greedy generation printed inherited temperature/top_p/top_k warnings; the source explicitly sets do_sample=False for greedy runs."
+    },
+    {
+      "kind": "small_dev_set",
+      "detail": "Only four preference dev pairs were retained; all three trials reach printed dev reward accuracy 1.0, so this metric does not distinguish the candidates."
+    },
+    {
+      "kind": "nonmonotonic_curves",
+      "detail": "Train logged-window loss/margin and baseline dev loss are not strictly monotonic; selected baseline dev loss rises slightly from step 30 to 40."
+    }
+  ]
+}

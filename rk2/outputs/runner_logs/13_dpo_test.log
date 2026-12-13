@@ -1,0 +1,32 @@
+
+COMMAND: /work/autoservice-rk2-20261212/env/torch291-rk2-v1/bin/python evaluate.py --variant dpo --suite test
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:02<00:02,  2.47s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.81s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.91s/it]
+/work/autoservice-rk2-20261212/env/torch291-rk2-v1/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.7` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/work/autoservice-rk2-20261212/env/torch291-rk2-v1/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.8` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/work/autoservice-rk2-20261212/env/torch291-rk2-v1/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+dpo/test: 1/18; format=True
+dpo/test: 2/18; format=True
+dpo/test: 3/18; format=True
+dpo/test: 4/18; format=True
+dpo/test: 5/18; format=True
+dpo/test: 6/18; format=True
+dpo/test: 7/18; format=True
+dpo/test: 8/18; format=True
+dpo/test: 9/18; format=True
+dpo/test: 10/18; format=True
+dpo/test: 11/18; format=True
+dpo/test: 12/18; format=True
+dpo/test: 13/18; format=False
+dpo/test: 14/18; format=True
+dpo/test: 15/18; format=False
+dpo/test: 16/18; format=True
+dpo/test: 17/18; format=True
+dpo/test: 18/18; format=True

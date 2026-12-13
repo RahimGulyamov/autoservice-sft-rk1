@@ -1,0 +1,27 @@
+
+COMMAND: /work/autoservice-rk2-20261212/env/torch291-rk2-v1/bin/python prepare.py
+{
+  "split_protocol": "Фиксированные семейства до генерации; новый test только после dev-selection; regression РК1 отдельно.",
+  "splits": {
+    "train": {
+      "rows": 40,
+      "groups": 20,
+      "sha256": "d54467f4c92f957620fe01ccd6f5cf37856d546e7034bab8ac0a4f7f4f7b2360"
+    },
+    "dev": {
+      "rows": 8,
+      "groups": 4,
+      "sha256": "50053cc2d7ebf7dad0e3669363362a8e3b3e0a8f7c2dca1783f28f137d2174f2"
+    },
+    "test": {
+      "rows": 18,
+      "groups": 18,
+      "sha256": "1b51cec079ce87d2e895dd59986ca394f55ee40228cdee908ecfd6f75aee5688"
+    },
+    "regression": {
+      "rows": 24,
+      "groups": 12,
+      "sha256": "e7c2d00c51cde9a75258c93ed56c8d5007e79731526b18c3645b4f67d3816a12"
+    }
+  }
+}

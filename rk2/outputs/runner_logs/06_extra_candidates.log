@@ -1,0 +1,58 @@
+
+COMMAND: /work/autoservice-rk2-20261212/env/torch291-rk2-v1/bin/python preferences.py collect --extra
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:02<00:02,  2.49s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.83s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.93s/it]
+SFT candidates 1/48, candidate 4/5; contract=False
+SFT candidates 1/48, candidate 5/5; contract=False
+SFT candidates 2/48, candidate 4/5; contract=False
+SFT candidates 2/48, candidate 5/5; contract=True
+SFT candidates 3/48, candidate 4/5; contract=True
+SFT candidates 3/48, candidate 5/5; contract=False
+SFT candidates 4/48, candidate 4/5; contract=False
+SFT candidates 4/48, candidate 5/5; contract=True
+SFT candidates 10/48, candidate 4/5; contract=False
+SFT candidates 10/48, candidate 5/5; contract=False
+SFT candidates 11/48, candidate 4/5; contract=True
+SFT candidates 11/48, candidate 5/5; contract=True
+SFT candidates 12/48, candidate 4/5; contract=False
+SFT candidates 12/48, candidate 5/5; contract=False
+SFT candidates 14/48, candidate 4/5; contract=True
+SFT candidates 14/48, candidate 5/5; contract=False
+SFT candidates 19/48, candidate 4/5; contract=True
+SFT candidates 19/48, candidate 5/5; contract=True
+SFT candidates 23/48, candidate 4/5; contract=True
+SFT candidates 23/48, candidate 5/5; contract=True
+SFT candidates 25/48, candidate 4/5; contract=False
+SFT candidates 25/48, candidate 5/5; contract=True
+SFT candidates 26/48, candidate 4/5; contract=True
+SFT candidates 26/48, candidate 5/5; contract=True
+SFT candidates 28/48, candidate 4/5; contract=False
+SFT candidates 28/48, candidate 5/5; contract=True
+SFT candidates 33/48, candidate 4/5; contract=True
+SFT candidates 33/48, candidate 5/5; contract=True
+SFT candidates 34/48, candidate 4/5; contract=False
+SFT candidates 34/48, candidate 5/5; contract=True
+SFT candidates 35/48, candidate 4/5; contract=False
+SFT candidates 35/48, candidate 5/5; contract=True
+SFT candidates 38/48, candidate 4/5; contract=True
+SFT candidates 38/48, candidate 5/5; contract=False
+SFT candidates 39/48, candidate 4/5; contract=False
+SFT candidates 39/48, candidate 5/5; contract=True
+SFT candidates 40/48, candidate 4/5; contract=True
+SFT candidates 40/48, candidate 5/5; contract=True
+SFT candidates 43/48, candidate 4/5; contract=True
+SFT candidates 43/48, candidate 5/5; contract=False
+SFT candidates 44/48, candidate 4/5; contract=False
+SFT candidates 44/48, candidate 5/5; contract=True
+SFT candidates 45/48, candidate 4/5; contract=True
+SFT candidates 45/48, candidate 5/5; contract=False
+SFT candidates 46/48, candidate 4/5; contract=True
+SFT candidates 46/48, candidate 5/5; contract=True
+SFT candidates 47/48, candidate 4/5; contract=True
+SFT candidates 47/48, candidate 5/5; contract=False
+SFT candidates 48/48, candidate 4/5; contract=True
+SFT candidates 48/48, candidate 5/5; contract=True

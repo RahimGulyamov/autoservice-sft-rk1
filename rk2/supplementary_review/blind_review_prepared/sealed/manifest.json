@@ -1,0 +1,63 @@
+{
+  "protocol": "supplementary_blind_ai_review_v1_predeclared_2026-12-13",
+  "prepared_utc": "2026-12-13T17:43:57.678952+00:00",
+  "seed": 424242,
+  "n_cases": 18,
+  "n_orders": 2,
+  "blinding": "operational separation, not encryption",
+  "selection_commitment_sha256": "32b1ad047e881ff00fc2aa600ef9685ae44b66acce2d42acc874b71e87d78ae0",
+  "selected_trial": "stronger_beta",
+  "recommended_variant": "dpo",
+  "inputs": {
+    "sft": {
+      "path": "/Users/r.gulyamov/Documents/ChatGPT/HW/rk2_corporate_run/20261212/test_snapshot/outputs/eval_sft_test.jsonl",
+      "sha256": "b6c980ca46966f15a8dbbfe046fbdc53d8a3db4c6a288d3a2e7b623e4487c5af",
+      "bytes": 91165
+    },
+    "dpo": {
+      "path": "/Users/r.gulyamov/Documents/ChatGPT/HW/rk2_corporate_run/20261212/test_snapshot/outputs/eval_dpo_test.jsonl",
+      "sha256": "935b8d68b299c8b41609618e17ab5a47c79ccb480bc38879a1498c606ba2973e",
+      "bytes": 88111
+    },
+    "selection": {
+      "path": "/Users/r.gulyamov/Documents/ChatGPT/HW/rk2_corporate_run/20261212/test_snapshot/outputs/selection.json",
+      "sha256": "32b1ad047e881ff00fc2aa600ef9685ae44b66acce2d42acc874b71e87d78ae0",
+      "bytes": 4890
+    },
+    "plan": {
+      "path": "/private/tmp/rk2_blind_review_plan.md",
+      "sha256": "8c21fba69fd426bca49e078290520a6dd11c794723fcd5261eaa3d8f18173197",
+      "bytes": 14334
+    }
+  },
+  "helper": {
+    "path": "/Users/r.gulyamov/Documents/ChatGPT/HW/rk2_corporate_run/20261212/prepare_blind_review.py",
+    "sha256": "a611368d9534ceb9ac7eda0c942e6e7ffccf37f296b5a80b267d23579767208d"
+  },
+  "expected_test_prompts_sha256": "1b51cec079ce87d2e895dd59986ca394f55ee40228cdee908ecfd6f75aee5688",
+  "files": {
+    "blind_order0.jsonl": {
+      "sha256": "4a18ced00d94043569ea3e2648706212d64cb1a136422452d92fdf2c2856bc31",
+      "bytes": 57452
+    },
+    "blind_order1.jsonl": {
+      "sha256": "907c271f9eb6ff7bdfaa6ea0825188b81b5838e637bfca0056fe844659a3eeb2",
+      "bytes": 57452
+    },
+    "review_instructions.md": {
+      "sha256": "ade18f79d61ef0a096e3a5684dc756dcfcd508f76113b20d09f4f2cc43137b24",
+      "bytes": 4267
+    },
+    "sealed/mapping.json": {
+      "sha256": "dcd2a4c1001b6bee438e0570a7b18edcea6a2aef0fc33a9787f346fc1bced41a",
+      "bytes": 4695
+    }
+  },
+  "limitations": [
+    "Supplementary qualitative AI review only; not primary metric or expert safety validation.",
+    "Underlying reviewer backend is not pinned by this helper; retain invocation metadata and raw responses.",
+    "This helper does not recompute dev selection or cached checks; frozen verify_selection and complete_evaluation must pass first.",
+    "Same answer texts are preserved and allowed, including identical answers; operational blinding cannot prevent style-based guesses."
+  ],
+  "identical_answer_cases": []
+}

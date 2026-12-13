@@ -1,0 +1,15 @@
+{
+  "trial": {
+    "id": "conservative",
+    "beta": 0.1,
+    "learning_rate": 5e-06,
+    "steps": 40
+  },
+  "smoke": true,
+  "seed": 42,
+  "data_sha256": {
+    "train": "78626c95e764835dbd8a101fcb254f607155d6ce4b806e8f73c135222213371e",
+    "dev": "6d1c6f9c83ff61080f7159bdb21fbbef3bc6472f9f7a8358f50eb5682a50799b"
+  },
+  "sft_sha256": "c5c115c781b9aac27b4f0f213f237c83800a2754b252dc338bbefe873c25bbc4"
+}

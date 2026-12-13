@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-10",
+  "reason": "Temporary GPU session was replaced before the long candidate stage reached its snapshot boundary",
+  "public_commit": "988681057437e9ee3aaa7b0a9f8e08255e7e1e0b",
+  "public_branch": "rk2-recovery-dec8",
+  "public_notebook_path": "rk2/autoservice_rk2_persistent_colab.ipynb",
+  "notebook_sha256": "71bf31abc04017b02bc2b9b2368f092b2ec4569dbd6144c9bf62e8730723c58e",
+  "public_unauthenticated_bytes_verified": true,
+  "source_bundle_sha256": "e0d4b110e6909f635448c07b69fcc38bd1a18c9ff8abc9c1b15f3ea34dc5e376",
+  "source_bundle_identical_to_original_recovery": true,
+  "frozen_experiment_files_unchanged": 11,
+  "changed_code_cells": [
+    2,
+    20,
+    22
+  ],
+  "resume_run_id": "20261210T180357Z",
+  "persistent_project": "/content/drive/MyDrive/autoservice_rk2_backups/20261210T180357Z/autoservice_rk2",
+  "restore_snapshot": "03_prepare.zip",
+  "restore_snapshot_sha256": "d58e303a3830d8cb74542e0b52a1c5f126fa897facc72a8506c1427afa48209b",
+  "gpu_execution_confirmed_for_this_notebook": false,
+  "final_artifacts_received": false,
+  "note": "This records preparation/publication, not completed training. Browser download waits and large Monaco setValue updates were unreliable; use the pinned notebook import.",
+  "active_colab_url": "https://colab.research.google.com/drive/1sdq5KWG5uiIVl7b-qGLzY3DiM42vlXBl",
+  "active_tab_id": "9",
+  "run_all_clicked_once": true,
+  "last_observed_state": "Provisioning runtime; 11 code cells queued"
+}

@@ -1,0 +1,18 @@
+{
+  "utc": "2026-12-13T17:51:58.347836+00:00",
+  "note": "Both raw reviewer files saved and hashed before unblinding mapping by root",
+  "raw_outputs": {
+    "0": {
+      "file": "blind_review_order0_raw.jsonl",
+      "bytes": 62783,
+      "sha256": "1e824b1be27691d86de00ae170c7ca2410ccdac7b21c3db269fb48eb74dd7538",
+      "rows": 18
+    },
+    "1": {
+      "file": "blind_review_order1_raw.jsonl",
+      "bytes": 67351,
+      "sha256": "3b005f0bf815fd620351ef58a3f4a298cc2422d8efa4537df4650dba2bbbad71",
+      "rows": 18
+    }
+  }
+}

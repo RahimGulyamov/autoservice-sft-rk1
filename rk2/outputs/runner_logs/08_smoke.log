@@ -1,0 +1,44 @@
+
+COMMAND: /work/autoservice-rk2-20261212/env/torch291-rk2-v1/bin/python train_dpo.py --smoke
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:02<00:02,  2.57s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.87s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.98s/it]
+Hashing the frozen NF4 base parameters before training...
+No label_names provided for model class `PeftModelForCausalLM`. Since `PeftModel` hides base models input arguments, if label_names is not given, label_names can't be set automatically within `Trainer`. Note that empty label_names list will be used instead.
+
+Eval dataset reference log probs:   0%|          | 0/2 [00:00<?, ?it/s]
+Eval dataset reference log probs:  50%|█████     | 1/2 [00:00<00:00,  6.79it/s]
+Eval dataset reference log probs: 100%|██████████| 2/2 [00:00<00:00,  8.24it/s]
+Eval dataset reference log probs: 100%|██████████| 2/2 [00:00<00:00,  7.98it/s]
+
+  0%|          | 0/2 [00:00<?, ?it/s]
+100%|██████████| 2/2 [00:00<00:00, 28.93it/s]
+
+Train dataset reference log probs:   0%|          | 0/4 [00:00<?, ?it/s]
+Train dataset reference log probs:  25%|██▌       | 1/4 [00:00<00:00,  4.84it/s]
+Train dataset reference log probs:  50%|█████     | 2/4 [00:00<00:00,  4.69it/s]
+Train dataset reference log probs:  75%|███████▌  | 3/4 [00:00<00:00,  4.46it/s]
+Train dataset reference log probs: 100%|██████████| 4/4 [00:00<00:00,  4.45it/s]
+Train dataset reference log probs: 100%|██████████| 4/4 [00:00<00:00,  4.50it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:00<00:00,  2.69it/s]
+                                             
+{'loss': 0.6931, 'grad_norm': 13.075960159301758, 'learning_rate': 5e-06, 'rewards/chosen': 0.0, 'rewards/rejected': 0.0, 'rewards/accuracies': 0.0, 'rewards/margins': 0.0, 'logps/chosen': -87.15875244140625, 'logps/rejected': -103.37008666992188, 'logits/chosen': -3.215096950531006, 'logits/rejected': -3.1627395153045654, 'epoch': 0.25}
+
+100%|██████████| 1/1 [00:00<00:00,  2.69it/s]
+                                             
+{'train_runtime': 0.3751, 'train_samples_per_second': 2.666, 'train_steps_per_second': 2.666, 'train_loss': 0.6931471824645996, 'epoch': 0.25}
+
+100%|██████████| 1/1 [00:00<00:00,  2.69it/s]
+100%|██████████| 1/1 [00:00<00:00,  2.68it/s]
+
+  0%|          | 0/2 [00:00<?, ?it/s]
+100%|██████████| 2/2 [00:00<00:00, 28.49it/s]
+Checking frozen reference and base parameter hashes...
+/work/autoservice-rk2-20261212/env/torch291-rk2-v1/lib/python3.10/site-packages/peft/utils/save_and_load.py:236: UserWarning: Could not find a config file in Qwen/Qwen2.5-3B-Instruct - will assume that the vocabulary was not modified.
+  warnings.warn(
+Completed smoke: /work/autoservice-rk2-20261212/run/autoservice_rk2/outputs/smoke/adapter

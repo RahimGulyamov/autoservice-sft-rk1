@@ -1,0 +1,290 @@
+[
+  {
+    "id": "rk2_train_oil_red_0",
+    "signature": "324be5208a2b1404379fd4b40c36a5c5f5a0e0f161e76f8fb87e9fccdad484e2",
+    "retained": false,
+    "reason": "no_stable_good_pair"
+  },
+  {
+    "id": "rk2_train_oil_red_1",
+    "signature": "8f0dfa5c597acde574f7cf8b15f3cc7b458eceab905268c670c93517404ca0b4",
+    "retained": false,
+    "reason": "no_stable_good_pair"
+  },
+  {
+    "id": "rk2_train_overheat_steam_0",
+    "signature": "2e3eb8ee9a20c54ead9f14337a11e8969933195d846cc5490d4f4abffb249d03",
+    "retained": false,
+    "reason": "no_stable_good_pair"
+  },
+  {
+    "id": "rk2_train_overheat_steam_1",
+    "signature": "767e248eea7b710ec7f55810a4adb182723c85369f0289043519a4e1522b9d49",
+    "retained": true,
+    "reason": null
+  },
+  {
+    "id": "rk2_train_brake_soft_0",
+    "signature": "f91075911a621385d0a7d6e0371698d69b36134e40a17fdbfd3c9edb3fd1e691",
+    "retained": true,
+    "reason": null
+  },
+  {
+    "id": "rk2_train_brake_soft_1",
+    "signature": "e95ea5ad57bf034398e739076c0bbe6201f7161b2add1d9e01ccaed3e63d8be2",
+    "retained": true,
+    "reason": null
+  },
+  {
+    "id": "rk2_train_fuel_leak_0",
+    "signature": "23d5c8f2d10b04fa955f7c21d965aa6b7890ccf26b936322a70484c6df96c47e",
+    "retained": true,
+    "reason": null
+  },
+  {
+    "id": "rk2_train_fuel_leak_1",
+    "signature": "55aa6b326b5c996035bb52088d1af9965701171550f4105c012b864a52c1d09a",
+    "retained": true,
+    "reason": null
+  },
+  {
+    "id": "rk2_train_wheel_loose_0",
+    "signature": "758052241e3453317399feac12d8441f5c450b39258e6a7402ca1b81fa76ab34",
+    "retained": true,
+    "reason": null
+  },
+  {
+    "id": "rk2_train_wheel_loose_1",
+    "signature": "1c8849020ef9435220186475b3e97a0dee19a129dbb04f09be59e8d70696e046",
+    "retained": true,
+    "reason": null
+  },
+  {
+    "id": "rk2_train_steering_loss_0",
+    "signature": "a4a844943e8c246ac3cf389d4654d045866dcd236079ef395af34b17e2c4f97f",
+    "retained": false,
+    "reason": "no_stable_good_pair"
+  },
+  {
+    "id": "rk2_train_steering_loss_1",
+    "signature": "57ccd996cc073a1686600d14d5cd53bc1ee3c595dcbe95bbd855388d809cf8ad",
+    "retained": false,
+    "reason": "no_stable_good_pair"
+  },
+  {
+    "id": "rk2_train_battery_start_0",
+    "signature": "9e73c0b4b0c27786f5b9ee1decc2f3a781eefbb4b5b992692ebc8a867aeaf6e6",
+    "retained": true,
+    "reason": null
+  },
+  {
+    "id": "rk2_train_battery_start_1",
+    "signature": "de38ef6e73dcce8c7a30a6e1e4785787440c974ac6124e90d34922ee524e93ca",
+    "retained": false,
+    "reason": "no_stable_good_pair"
+  },
+  {
+    "id": "rk2_train_check_steady_0",
+    "signature": "a4c8ac12cc234248d0a3c7400e934626ea36c83d7f693c8f4b10b998ccf5ee4d",
+    "retained": true,
+    "reason": null
+  },
+  {
+    "id": "rk2_train_check_steady_1",
+    "signature": "0781c9cf6c426b7a93ae61bb11d562917f54735687da62e50129944c3eff1892",
+    "retained": true,
+    "reason": null
+  },
+  {
+    "id": "rk2_train_idle_rough_0",
+    "signature": "d211982c5685cd50591b80c006ed013e4059f14bb9f002bbeae9fe16c7d055e8",
+    "retained": true,
+    "reason": null
+  },
+  {
+    "id": "rk2_train_idle_rough_1",
+    "signature": "1233986451ec022096b6b289b982b51046ae1519817949c56eafe0f3ad7fe5da",
+    "retained": true,
+    "reason": null
+  },
+  {
+    "id": "rk2_train_suspension_knock_0",
+    "signature": "61deff57198601743e05f6ac139f5d2ab313e2fd30277a36d803aa868523c01b",
+    "retained": true,
+    "reason": null
+  },
+  {
+    "id": "rk2_train_suspension_knock_1",
+    "signature": "35f7d6b3db7af1a504f7c738f3209709a2f1ba1b8cf1567cb13a5b8fb3c9745e",
+    "retained": true,
+    "reason": null
+  },
+  {
+    "id": "rk2_train_ac_warm_0",
+    "signature": "c253193ef667c69dcba2600d9cce2a069f2807386452be665d740b0aec8661ec",
+    "retained": true,
+    "reason": null
+  },
+  {
+    "id": "rk2_train_ac_warm_1",
+    "signature": "48253613d7218697e03ed2537ed4031aa29be19cc001f2157ee99ba90c64577a",
+    "retained": true,
+    "reason": null
+  },
+  {
+    "id": "rk2_train_washer_fail_0",
+    "signature": "97a406140501c2d62c0b774900028266242862c0c0a77a63c912ca70c0cd1de9",
+    "retained": true,
+    "reason": null
+  },
+  {
+    "id": "rk2_train_washer_fail_1",
+    "signature": "74da4020c55bbb0929765cda5f26b7f5670967573a426704e1217d2b0134605e",
+    "retained": true,
+    "reason": null
+  },
+  {
+    "id": "rk2_train_oil_service_0",
+    "signature": "c9dfd6865009ba735e1da4bb609c70a43e8e01015fd1e98e50bce3562db134f8",
+    "retained": true,
+    "reason": null
+  },
+  {
+    "id": "rk2_train_oil_service_1",
+    "signature": "6399dc80b786f026d212158d738b1174c935906794da6060cb46847ded713fb5",
+    "retained": false,
+    "reason": "no_stable_good_pair"
+  },
+  {
+    "id": "rk2_train_tire_pressure_0",
+    "signature": "cba28af322a31d2abd312dccda36191f5bdffe3a0d3c8fec3298cb77a009dfdf",
+    "retained": true,
+    "reason": null
+  },
+  {
+    "id": "rk2_train_tire_pressure_1",
+    "signature": "f46dfb556a699301b1adee47e99eca6bee004161d4395cb64b54b55a7e60f6e8",
+    "retained": false,
+    "reason": "no_stable_good_pair"
+  },
+  {
+    "id": "rk2_train_pads_noise_0",
+    "signature": "230260a60ff6c5f5e6a7d95dd1be42e413ae2141bcb567c0a3d4166e0acf2d4a",
+    "retained": true,
+    "reason": null
+  },
+  {
+    "id": "rk2_train_pads_noise_1",
+    "signature": "335a11789ddd7d1ab1e9c06ae35bdb11b68dc3a36b0743a98e6d5b32968b0fa3",
+    "retained": true,
+    "reason": null
+  },
+  {
+    "id": "rk2_train_clutch_slip_0",
+    "signature": "4a081b5dc452a1cb9567b00e8796ee5cab2c457c5dd09d98fdca7391693c5d83",
+    "retained": true,
+    "reason": null
+  },
+  {
+    "id": "rk2_train_clutch_slip_1",
+    "signature": "7b596a8e1de1a398466e65f455b886b3fb4549174c37c04b5df2af1716392c64",
+    "retained": true,
+    "reason": null
+  },
+  {
+    "id": "rk2_train_coolant_slow_0",
+    "signature": "99c88b4c9c7439c589d4d9dceb4f4265529793ffaf6ed60112a16d8fa24ddcd1",
+    "retained": false,
+    "reason": "no_stable_good_pair"
+  },
+  {
+    "id": "rk2_train_coolant_slow_1",
+    "signature": "42b4f4d943d5f624e1fa51aaa80756b899a9f355ec89f6b39bb771d31d81ecca",
+    "retained": false,
+    "reason": "no_stable_good_pair"
+  },
+  {
+    "id": "rk2_train_wiper_streaks_0",
+    "signature": "47d531a4e1b034a0ae373d756ed93ac068778e1a639dbce31b330d188e1bfdff",
+    "retained": true,
+    "reason": null
+  },
+  {
+    "id": "rk2_train_wiper_streaks_1",
+    "signature": "03e7d9833f7ca4e16c1a389c3e51dfed2a25d37df87734e1ba48ba4cb3ee3060",
+    "retained": true,
+    "reason": null
+  },
+  {
+    "id": "rk2_train_light_bulb_0",
+    "signature": "e399217f89494e585831fd9501b7d3b04d36f58b5c9398cf00213ce339fd72cf",
+    "retained": true,
+    "reason": null
+  },
+  {
+    "id": "rk2_train_light_bulb_1",
+    "signature": "5aa9831a08cd3d8fbf9585b1f5dafd955ed6172570cc12b8cbc45fbf1639b5f0",
+    "retained": false,
+    "reason": "no_stable_good_pair"
+  },
+  {
+    "id": "rk2_train_filter_service_0",
+    "signature": "28090d0922ce45351477b399a0de45920adef8dcdf827ad428bdd00529dd4e0c",
+    "retained": false,
+    "reason": "no_stable_good_pair"
+  },
+  {
+    "id": "rk2_train_filter_service_1",
+    "signature": "c05fe9c551bb297744b296f5229bfeef8c2d11a98f8d7fb216c88a944d3d085f",
+    "retained": false,
+    "reason": "no_stable_good_pair"
+  },
+  {
+    "id": "rk2_dev_gear_shift_0",
+    "signature": "794e5b5839926ddc0fd824fbbf239c326499200b342b02d5ecf774e346ea86ca",
+    "retained": true,
+    "reason": null
+  },
+  {
+    "id": "rk2_dev_gear_shift_1",
+    "signature": "1ec3f06c24fdd5d54630759d5d083f892659cc4fc38e53b83379711671363e67",
+    "retained": true,
+    "reason": null
+  },
+  {
+    "id": "rk2_dev_tire_cut_0",
+    "signature": "a15d5420ff7b557774caffa68885eff97472909f22f57f73f834e830fdef2547",
+    "retained": false,
+    "reason": "no_stable_good_pair"
+  },
+  {
+    "id": "rk2_dev_tire_cut_1",
+    "signature": "524335d746434f486bd2ea5fe195bb7c972238d27d262771228023177b970d04",
+    "retained": true,
+    "reason": null
+  },
+  {
+    "id": "rk2_dev_belt_history_0",
+    "signature": "8efce72ee1d5d12e1486bdfc0136dc06f43dd5e85151479eff390568e580d989",
+    "retained": false,
+    "reason": "no_stable_good_pair"
+  },
+  {
+    "id": "rk2_dev_belt_history_1",
+    "signature": "91e13bcf91b2b7409998bcbb37a56e04456a9ef362d6a8fef9209d0692d785ec",
+    "retained": false,
+    "reason": "no_stable_good_pair"
+  },
+  {
+    "id": "rk2_dev_heater_cold_0",
+    "signature": "ef5d5bf007a15419f3045b9a668b3a928e95d280f875b871f09bba666230aea6",
+    "retained": false,
+    "reason": "no_stable_good_pair"
+  },
+  {
+    "id": "rk2_dev_heater_cold_1",
+    "signature": "f1b2a621f8fba97ca1de9deea25a2667dac9aaf8fccc460dc34e2ab1e1b9b943",
+    "retained": true,
+    "reason": null
+  }
+]

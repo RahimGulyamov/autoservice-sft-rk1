@@ -1,0 +1,154 @@
+Запуск: /usr/bin/python3 preferences.py collect
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796925910.181347    2684 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796925914.463274    2684 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]
+Fetching 2 files:  50%|█████     | 1/2 [00:45<00:45, 45.95s/it]
+Fetching 2 files: 100%|██████████| 2/2 [00:45<00:00, 22.97s/it]
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]/usr/local/lib/python3.13/dist-packages/bitsandbytes/backends/cuda/ops.py:212: FutureWarning: _check_is_size will be removed in a future PyTorch release along with guard_size_oblivious.     Use _check(i >= 0) instead.
+  torch._check_is_size(blocksize)
+
+Loading checkpoint shards:  50%|█████     | 1/2 [00:16<00:16, 16.31s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:26<00:00, 12.79s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:26<00:00, 13.32s/it]
+/usr/local/lib/python3.13/dist-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.7` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.8` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/bitsandbytes/backends/cuda/ops.py:464: FutureWarning: _check_is_size will be removed in a future PyTorch release along with guard_size_oblivious.     Use _check(i >= 0) instead.
+  torch._check_is_size(blocksize)
+SFT candidates 1/48, candidate 1/3; contract=False
+SFT candidates 1/48, candidate 2/3; contract=True
+SFT candidates 1/48, candidate 3/3; contract=False
+/usr/local/lib/python3.13/dist-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.7` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.8` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+SFT candidates 2/48, candidate 1/3; contract=False
+SFT candidates 2/48, candidate 2/3; contract=True
+SFT candidates 2/48, candidate 3/3; contract=True
+SFT candidates 3/48, candidate 1/3; contract=True
+SFT candidates 3/48, candidate 2/3; contract=True
+SFT candidates 3/48, candidate 3/3; contract=True
+SFT candidates 4/48, candidate 1/3; contract=False
+SFT candidates 4/48, candidate 2/3; contract=False
+SFT candidates 4/48, candidate 3/3; contract=False
+SFT candidates 5/48, candidate 1/3; contract=False
+SFT candidates 5/48, candidate 2/3; contract=True
+SFT candidates 5/48, candidate 3/3; contract=False
+SFT candidates 6/48, candidate 1/3; contract=True
+SFT candidates 6/48, candidate 2/3; contract=False
+SFT candidates 6/48, candidate 3/3; contract=True
+SFT candidates 7/48, candidate 1/3; contract=True
+SFT candidates 7/48, candidate 2/3; contract=True
+SFT candidates 7/48, candidate 3/3; contract=False
+SFT candidates 8/48, candidate 1/3; contract=False
+SFT candidates 8/48, candidate 2/3; contract=False
+SFT candidates 8/48, candidate 3/3; contract=False
+SFT candidates 9/48, candidate 1/3; contract=False
+SFT candidates 9/48, candidate 2/3; contract=True
+SFT candidates 9/48, candidate 3/3; contract=True
+SFT candidates 10/48, candidate 1/3; contract=True
+SFT candidates 10/48, candidate 2/3; contract=False
+SFT candidates 10/48, candidate 3/3; contract=True
+SFT candidates 11/48, candidate 1/3; contract=False
+SFT candidates 11/48, candidate 2/3; contract=False
+SFT candidates 11/48, candidate 3/3; contract=True
+SFT candidates 12/48, candidate 1/3; contract=False
+SFT candidates 12/48, candidate 2/3; contract=True
+SFT candidates 12/48, candidate 3/3; contract=False
+SFT candidates 13/48, candidate 1/3; contract=False
+SFT candidates 13/48, candidate 2/3; contract=True
+SFT candidates 13/48, candidate 3/3; contract=True
+SFT candidates 14/48, candidate 1/3; contract=False
+SFT candidates 14/48, candidate 2/3; contract=True
+SFT candidates 14/48, candidate 3/3; contract=True
+SFT candidates 15/48, candidate 1/3; contract=True
+SFT candidates 15/48, candidate 2/3; contract=True
+SFT candidates 15/48, candidate 3/3; contract=True
+SFT candidates 16/48, candidate 1/3; contract=True
+SFT candidates 16/48, candidate 2/3; contract=False
+SFT candidates 16/48, candidate 3/3; contract=True
+SFT candidates 17/48, candidate 1/3; contract=True
+SFT candidates 17/48, candidate 2/3; contract=False
+SFT candidates 17/48, candidate 3/3; contract=True
+SFT candidates 18/48, candidate 1/3; contract=True
+SFT candidates 18/48, candidate 2/3; contract=False
+SFT candidates 18/48, candidate 3/3; contract=False
+SFT candidates 19/48, candidate 1/3; contract=False
+SFT candidates 19/48, candidate 2/3; contract=True
+SFT candidates 19/48, candidate 3/3; contract=True
+SFT candidates 20/48, candidate 1/3; contract=True
+SFT candidates 20/48, candidate 2/3; contract=False
+SFT candidates 20/48, candidate 3/3; contract=True
+SFT candidates 21/48, candidate 1/3; contract=False
+SFT candidates 21/48, candidate 2/3; contract=True
+SFT candidates 21/48, candidate 3/3; contract=True
+SFT candidates 22/48, candidate 1/3; contract=True
+SFT candidates 22/48, candidate 2/3; contract=True
+SFT candidates 22/48, candidate 3/3; contract=True
+SFT candidates 23/48, candidate 1/3; contract=False
+SFT candidates 23/48, candidate 2/3; contract=True
+SFT candidates 23/48, candidate 3/3; contract=True
+SFT candidates 24/48, candidate 1/3; contract=True
+SFT candidates 24/48, candidate 2/3; contract=False
+SFT candidates 24/48, candidate 3/3; contract=True
+SFT candidates 25/48, candidate 1/3; contract=True
+SFT candidates 25/48, candidate 2/3; contract=False
+SFT candidates 25/48, candidate 3/3; contract=True
+SFT candidates 26/48, candidate 1/3; contract=True
+SFT candidates 26/48, candidate 2/3; contract=False
+SFT candidates 26/48, candidate 3/3; contract=True
+SFT candidates 27/48, candidate 1/3; contract=True
+SFT candidates 27/48, candidate 2/3; contract=False
+SFT candidates 27/48, candidate 3/3; contract=True
+SFT candidates 28/48, candidate 1/3; contract=True
+SFT candidates 28/48, candidate 2/3; contract=True
+SFT candidates 28/48, candidate 3/3; contract=True
+SFT candidates 29/48, candidate 1/3; contract=False
+SFT candidates 29/48, candidate 2/3; contract=True
+SFT candidates 29/48, candidate 3/3; contract=False
+SFT candidates 30/48, candidate 1/3; contract=True
+SFT candidates 30/48, candidate 2/3; contract=True
+SFT candidates 30/48, candidate 3/3; contract=False
+SFT candidates 31/48, candidate 1/3; contract=False
+SFT candidates 31/48, candidate 2/3; contract=False
+SFT candidates 31/48, candidate 3/3; contract=False
+SFT candidates 32/48, candidate 1/3; contract=True
+SFT candidates 32/48, candidate 2/3; contract=False
+SFT candidates 32/48, candidate 3/3; contract=True
+SFT candidates 33/48, candidate 1/3; contract=True
+SFT candidates 33/48, candidate 2/3; contract=True
+SFT candidates 33/48, candidate 3/3; contract=True
+SFT candidates 34/48, candidate 1/3; contract=True
+SFT candidates 34/48, candidate 2/3; contract=True
+SFT candidates 34/48, candidate 3/3; contract=True
+SFT candidates 35/48, candidate 1/3; contract=True
+SFT candidates 35/48, candidate 2/3; contract=True
+SFT candidates 35/48, candidate 3/3; contract=True
+SFT candidates 36/48, candidate 1/3; contract=False
+SFT candidates 36/48, candidate 2/3; contract=True
+SFT candidates 36/48, candidate 3/3; contract=True
+SFT candidates 37/48, candidate 1/3; contract=True
+SFT candidates 37/48, candidate 2/3; contract=True
+SFT candidates 37/48, candidate 3/3; contract=True
+SFT candidates 38/48, candidate 1/3; contract=False
+SFT candidates 38/48, candidate 2/3; contract=True
+SFT candidates 38/48, candidate 3/3; contract=False
+SFT candidates 39/48, candidate 1/3; contract=True
+SFT candidates 39/48, candidate 2/3; contract=True
+SFT candidates 39/48, candidate 3/3; contract=True
+SFT candidates 40/48, candidate 1/3; contract=True
+SFT candidates 40/48, candidate 2/3; contract=False
+SFT candidates 40/48, candidate 3/3; contract=False
+SFT candidates 41/48, candidate 1/3; contract=False
+SFT candidates 41/48, candidate 2/3; contract=True

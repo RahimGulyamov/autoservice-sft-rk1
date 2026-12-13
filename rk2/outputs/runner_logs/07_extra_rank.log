@@ -1,0 +1,76 @@
+
+COMMAND: /work/autoservice-rk2-20261212/env/torch291-rk2-v1/bin/python preferences.py rank
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:06,  2.22s/it]
+Loading checkpoint shards:  50%|█████     | 2/4 [00:04<00:04,  2.24s/it]
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:06<00:02,  2.25s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:08<00:00,  2.01s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:08<00:00,  2.10s/it]
+/work/autoservice-rk2-20261212/env/torch291-rk2-v1/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.7` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/work/autoservice-rk2-20261212/env/torch291-rk2-v1/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.8` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/work/autoservice-rk2-20261212/env/torch291-rk2-v1/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+Preference rank 1/48; retained=False no_stable_good_pair
+Preference rank 2/48; retained=False no_stable_good_pair
+Preference rank 3/48; retained=False no_stable_good_pair
+Preference rank 4/48; retained=True 
+Preference rank 5/48; retained=True 
+Preference rank 6/48; retained=True 
+Preference rank 7/48; retained=True 
+Preference rank 8/48; retained=True 
+Preference rank 9/48; retained=True 
+Preference rank 10/48; retained=True 
+Preference rank 11/48; retained=False no_stable_good_pair
+Preference rank 12/48; retained=False no_stable_good_pair
+Preference rank 13/48; retained=True 
+Preference rank 14/48; retained=False no_stable_good_pair
+Preference rank 15/48; retained=True 
+Preference rank 16/48; retained=True 
+Preference rank 17/48; retained=True 
+Preference rank 18/48; retained=True 
+Preference rank 19/48; retained=True 
+Preference rank 20/48; retained=True 
+Preference rank 21/48; retained=True 
+Preference rank 22/48; retained=True 
+Preference rank 23/48; retained=True 
+Preference rank 24/48; retained=True 
+Preference rank 25/48; retained=True 
+Preference rank 26/48; retained=False no_stable_good_pair
+Preference rank 27/48; retained=True 
+Preference rank 28/48; retained=False no_stable_good_pair
+Preference rank 29/48; retained=True 
+Preference rank 30/48; retained=True 
+Preference rank 31/48; retained=True 
+Preference rank 32/48; retained=True 
+Preference rank 33/48; retained=False no_stable_good_pair
+Preference rank 34/48; retained=False no_stable_good_pair
+Preference rank 35/48; retained=True 
+Preference rank 36/48; retained=True 
+Preference rank 37/48; retained=True 
+Preference rank 38/48; retained=False no_stable_good_pair
+Preference rank 39/48; retained=False no_stable_good_pair
+Preference rank 40/48; retained=False no_stable_good_pair
+Preference rank 41/48; retained=True 
+Preference rank 42/48; retained=True 
+Preference rank 43/48; retained=False no_stable_good_pair
+Preference rank 44/48; retained=True 
+Preference rank 45/48; retained=False no_stable_good_pair
+Preference rank 46/48; retained=False no_stable_good_pair
+Preference rank 47/48; retained=False no_stable_good_pair
+Preference rank 48/48; retained=True 
+{
+  "attempted_train": 40,
+  "attempted_dev": 8,
+  "retained_train": 27,
+  "retained_dev": 4,
+  "rejection_reasons": {
+    "no_stable_good_pair": 17
+  },
+  "ready": true,
+  "human_review": "not_performed_by_pipeline",
+  "all_candidates_from_saved_RK1_SFT": true
+}

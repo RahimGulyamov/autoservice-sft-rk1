@@ -1,4 +1,12 @@
-# РК1: помощник автосервиса — Qwen2.5-3B + QLoRA
+# Генеративные языковые модели: автосервис
+
+## РК2 — DPO, 13 декабря 2026
+
+**[Отчёт PDF, 10 страниц](rk2/REPORT_FINAL_RK2.pdf)** · [все материалы РК2](rk2/README.md) · [Colab T4 «Выполнить всё»](https://colab.research.google.com/github/RahimGulyamov/autoservice-sft-rk1/blob/main/rk2/autoservice_rk2_fresh_colab.ipynb) · [полный пакет](https://github.com/RahimGulyamov/autoservice-sft-rk1/releases/tag/rk2-2026-12-13).
+
+Реально обучены три DPO-адаптера на27train/4dev preference-парах. На18новых вопросах contract10/18→14/18 (CI включает0), primary judge2/18устойчивых побед DPO. На опасных regression-сценариях срочность7/8→6/8: улучшение безопасности не заявляется. [Данные](rk2/data/preferences_train.jsonl), [выбранные safetensors](rk2/outputs/trials/stronger_beta/adapter/adapter_model.safetensors), [метрики](rk2/outputs/metrics.csv), [проверка без GPU](rk2/OFFLINE_AUDIT.json). Работа подготовлена с помощью ИИ.
+
+## РК1: помощник автосервиса — Qwen2.5-3B + QLoRA
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RahimGulyamov/autoservice-sft-rk1/blob/main/autoservice_colab.ipynb)
 

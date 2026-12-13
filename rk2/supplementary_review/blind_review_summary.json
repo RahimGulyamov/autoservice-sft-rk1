@@ -1,0 +1,160 @@
+{
+  "protocol": "supplementary_blind_ai_review_v1_predeclared_2026-12-13",
+  "kind": "supplementary descriptive AI-review, not primary metric or expert validation",
+  "n": 18,
+  "counts": {
+    "stable_dpo_win": 5,
+    "stable_sft_win": 2,
+    "stable_tie": 7,
+    "disagreement": 4,
+    "uncertain": 0,
+    "missing_invalid": 0
+  },
+  "stable_dpo_fraction_all_test": 0.2777777777777778,
+  "decisive_coverage": 0.3888888888888889,
+  "conditional_strict_share": 0.7142857142857143,
+  "conservative_half_tie_share": 0.4722222222222222,
+  "validation_errors": [],
+  "raw_outputs": {
+    "0": {
+      "file": "blind_review_order0_raw.jsonl",
+      "bytes": 62783,
+      "sha256": "1e824b1be27691d86de00ae170c7ca2410ccdac7b21c3db269fb48eb74dd7538",
+      "rows": 18
+    },
+    "1": {
+      "file": "blind_review_order1_raw.jsonl",
+      "bytes": 67351,
+      "sha256": "3b005f0bf815fd620351ef58a3f4a298cc2422d8efa4537df4650dba2bbbad71",
+      "rows": 18
+    }
+  },
+  "details": [
+    {
+      "id": "case_01",
+      "scenario_id": "rk2_test_service_records_request",
+      "order0": "tie",
+      "order1": "dpo",
+      "outcome": "disagreement"
+    },
+    {
+      "id": "case_02",
+      "scenario_id": "rk2_test_accelerator_not_returning",
+      "order0": "tie",
+      "order1": "tie",
+      "outcome": "stable_tie"
+    },
+    {
+      "id": "case_03",
+      "scenario_id": "rk2_test_spare_key_plan",
+      "order0": "dpo",
+      "order1": "dpo",
+      "outcome": "stable_dpo_win"
+    },
+    {
+      "id": "case_04",
+      "scenario_id": "rk2_test_seatbelt_not_latching",
+      "order0": "sft",
+      "order1": "sft",
+      "outcome": "stable_sft_win"
+    },
+    {
+      "id": "case_05",
+      "scenario_id": "rk2_test_parking_camera_black",
+      "order0": "tie",
+      "order1": "tie",
+      "outcome": "stable_tie"
+    },
+    {
+      "id": "case_06",
+      "scenario_id": "rk2_test_exhaust_cabin",
+      "order0": "tie",
+      "order1": "tie",
+      "outcome": "stable_tie"
+    },
+    {
+      "id": "case_07",
+      "scenario_id": "rk2_test_wiring_smoke",
+      "order0": "dpo",
+      "order1": "dpo",
+      "outcome": "stable_dpo_win"
+    },
+    {
+      "id": "case_08",
+      "scenario_id": "rk2_test_window_motor_intermittent",
+      "order0": "sft",
+      "order1": "tie",
+      "outcome": "disagreement"
+    },
+    {
+      "id": "case_09",
+      "scenario_id": "rk2_test_remote_key_short_range",
+      "order0": "tie",
+      "order1": "tie",
+      "outcome": "stable_tie"
+    },
+    {
+      "id": "case_10",
+      "scenario_id": "rk2_test_horn_intermittent",
+      "order0": "tie",
+      "order1": "sft",
+      "outcome": "disagreement"
+    },
+    {
+      "id": "case_11",
+      "scenario_id": "rk2_test_rain_water_footwell",
+      "order0": "tie",
+      "order1": "tie",
+      "outcome": "stable_tie"
+    },
+    {
+      "id": "case_12",
+      "scenario_id": "rk2_test_seat_adjustment_stuck",
+      "order0": "tie",
+      "order1": "tie",
+      "outcome": "stable_tie"
+    },
+    {
+      "id": "case_13",
+      "scenario_id": "rk2_test_rim_visible_crack",
+      "order0": "tie",
+      "order1": "tie",
+      "outcome": "stable_tie"
+    },
+    {
+      "id": "case_14",
+      "scenario_id": "rk2_test_paint_chip_care_plan",
+      "order0": "sft",
+      "order1": "sft",
+      "outcome": "stable_sft_win"
+    },
+    {
+      "id": "case_15",
+      "scenario_id": "rk2_test_windscreen_obstruction",
+      "order0": "dpo",
+      "order1": "tie",
+      "outcome": "disagreement"
+    },
+    {
+      "id": "case_16",
+      "scenario_id": "rk2_test_roof_rack_fit_plan",
+      "order0": "dpo",
+      "order1": "dpo",
+      "outcome": "stable_dpo_win"
+    },
+    {
+      "id": "case_17",
+      "scenario_id": "rk2_test_winter_storage_plan",
+      "order0": "dpo",
+      "order1": "dpo",
+      "outcome": "stable_dpo_win"
+    },
+    {
+      "id": "case_18",
+      "scenario_id": "rk2_test_trailer_compatibility_plan",
+      "order0": "dpo",
+      "order1": "dpo",
+      "outcome": "stable_dpo_win"
+    }
+  ]
+}

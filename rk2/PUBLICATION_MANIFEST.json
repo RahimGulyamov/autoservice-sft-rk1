@@ -1,0 +1,94 @@
+{
+  "format": "autoservice_rk2_publication_v1",
+  "published_date": "2026-12-13",
+  "author": "Rahim Gulyamov (RahimGulyamov), prepared with AI assistance",
+  "original_gpu_archive": {
+    "relative_path_in_release_bundle": "original_run/autoservice_rk2_results.zip",
+    "sha256": "50ece5b2f0e84801fe12e965ddccd7baeb0d22d4af7d264727db546ea2ec3b6b",
+    "bytes": 34989629,
+    "unmodified": true,
+    "original_artifact_hash_manifest_copy": "provenance/original_run_artifact_hashes.json"
+  },
+  "original_source_bundle_sha256": "e0d4b110e6909f635448c07b69fcc38bd1a18c9ff8abc9c1b15f3ea34dc5e376",
+  "experiment": {
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "selected_trial": "stronger_beta",
+    "selection_sha256": "32b1ad047e881ff00fc2aa600ef9685ae44b66acce2d42acc874b71e87d78ae0",
+    "three_trials_completed": true,
+    "training_steps_per_trial": "40 Trainer global steps; exact successful AMP optimizer update count not recorded",
+    "new_test_pairs": 18,
+    "regression_pairs": 24,
+    "qwen_judge_rows": 36,
+    "gpu_job_complete_resource_released": true
+  },
+  "data": {
+    "data/prompts_regression.jsonl": {
+      "sha256": "e7c2d00c51cde9a75258c93ed56c8d5007e79731526b18c3645b4f67d3816a12",
+      "bytes": 13644
+    },
+    "data/preferences_dev.jsonl": {
+      "sha256": "6d1c6f9c83ff61080f7159bdb21fbbef3bc6472f9f7a8358f50eb5682a50799b",
+      "bytes": 30129
+    },
+    "data/prompts_dev.jsonl": {
+      "sha256": "50053cc2d7ebf7dad0e3669363362a8e3b3e0a8f7c2dca1783f28f137d2174f2",
+      "bytes": 6429
+    },
+    "data/preferences_train.jsonl": {
+      "sha256": "78626c95e764835dbd8a101fcb254f607155d6ce4b806e8f73c135222213371e",
+      "bytes": 205717
+    },
+    "data/prompts_train.jsonl": {
+      "sha256": "d54467f4c92f957620fe01ccd6f5cf37856d546e7034bab8ac0a4f7f4f7b2360",
+      "bytes": 33769
+    },
+    "data/prompts_test.jsonl": {
+      "sha256": "1b51cec079ce87d2e895dd59986ca394f55ee40228cdee908ecfd6f75aee5688",
+      "bytes": 16663
+    }
+  },
+  "adapters": {
+    "inputs/sft_adapter/adapter_model.safetensors": {
+      "sha256": "c5c115c781b9aac27b4f0f213f237c83800a2754b252dc338bbefe873c25bbc4",
+      "bytes": 7391728
+    },
+    "outputs/trials/conservative/adapter/adapter_model.safetensors": {
+      "sha256": "9f68f79b5f778eec2921f1ad44735679507b3637c0fc7dd87508ed912db8558f",
+      "bytes": 7391728
+    },
+    "outputs/trials/baseline/adapter/adapter_model.safetensors": {
+      "sha256": "28eba85eac34404857f28baa007a1d92fad826daf0eebdf9ee1e16451969669f",
+      "bytes": 7391728
+    },
+    "outputs/trials/stronger_beta/adapter/adapter_model.safetensors": {
+      "sha256": "9d3e050bb83c4b23c54f29814f82d5e92993a6590c18ca518886edfaaa545272",
+      "bytes": 7391728
+    },
+    "outputs/smoke/adapter/adapter_model.safetensors": {
+      "sha256": "3dc8b2a356ea5d3bf163932777996414ade102ee8e4b4b8f150cb962b7eec1dd",
+      "bytes": 7391728
+    }
+  },
+  "publication_changes": {
+    "experiment_inputs_answers_selection_metrics_weights": "Copied byte-for-byte from original GPU archive; 11 frozen sources verified by offline audit.",
+    "original_report": "REPORT_RK2.md is preserved automatically generated run output.",
+    "editorial_report": "REPORT_FINAL_RK2.md/.pdf is the reviewed 10-page final report.",
+    "docs_and_attribution": "Public README, model LICENSE/NOTICE, recovery chronology and this manifest added/updated after execution.",
+    "supplementary_review": "Two predeclared blind AI orders, raw judgments, exact evidence validation, mapping, scripts and chronology separately published; primary results unchanged.",
+    "trainer_state": "Three original TrainerState records added from separately verified stage copies; original logs/summary match final archive.",
+    "fresh_colab": "Same embedded source bundle as recovery notebook; RESUME_RUN_ID empty and outputs cleared for independent Run all.",
+    "infra_package_builder": "Default source ZIP path corrected for standalone public checkout; experimental source ZIP unchanged.",
+    "hash_manifest": "outputs/artifact_hashes.json covers public distribution; original run manifest preserved separately."
+  },
+  "licenses": {
+    "model_agreement": "licenses/Qwen2.5-3B-Instruct-LICENSE.txt",
+    "sha256": "ef52482bb785733093dc9a2e8edd8e764c77d12d8e9d8f10a80c9b547d32d0f9",
+    "notice": "NOTICE"
+  },
+  "limits": [
+    "Offline consistency is not automotive expertise or safety validation.",
+    "Current complete experiment was run on H100; this exact data/weights run has not been repeated on T4.",
+    "Earlier Colab artifacts were lost and are not merged into final results.",
+    "Supplementary AI backend snapshot unpinned; no repeat of model judgments claimed."
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "format": "rk2_offline_inputs_verification_v1",
+  "utc": "2026-12-13T16:39:12.946463+00:00",
+  "verified": true,
+  "full_manifest_sha256": "902d7ef37a49eab19dad5e520571e62e202123aec1801e832b3300ee4a453e94",
+  "source_bundle_sha256": "e0d4b110e6909f635448c07b69fcc38bd1a18c9ff8abc9c1b15f3ea34dc5e376",
+  "frozen_source_sha256": {
+    "config.json": "9154b8822927edf1daaf9ba88b65d43441edc3152fc49c304cc3df00d95e6468",
+    "core.py": "f903203fd1cf18cf15487f6f7925b8ad67008382bea4b3bab984aae2b2bd6a81",
+    "scenarios.py": "ece24ff64c6f2c3dbb5fcec868c88ed6851944304d3a07a96b4e2d455ab1a64c",
+    "preferences.py": "629e2a700e66532acd150de8e31740e160c82fe1d4fd066360dcd08f3006352e",
+    "train_dpo.py": "4b0f67a8fd1383b7d32bb5d6b3b03f3f6c2f771eb723a3a933d928df9aa4d4cd",
+    "evaluate.py": "39a19a7bb0009e55c98301eca6206f51806002cb21135410bcbd1f0a6105794d",
+    "rk1_common.py": "4bf70a497314d41b807f149b1da96350b6f37b300e75df402fe6c57111354b63",
+    "rk1_checks.py": "ae852269b75555375dd96fc58401781c4aca93d988cfbab08bcbbd5e8c85a63f",
+    "requirements-colab.txt": "92da9c777401be8a671684723765d7e65a7bed84490b6392fb17e16e8919ffd2",
+    "prepare.py": "60388d1637df92e55987f3800e76e7f76ddef502f220734d53ae8bf08cce1f77",
+    "report.py": "2ada3a253ee87040ea01f1d3d36cb2e7ed59e31139cfb156e2ed8ca8602aeb31"
+  },
+  "sft_adapter_sha256": {
+    "adapter_model.safetensors": "c5c115c781b9aac27b4f0f213f237c83800a2754b252dc338bbefe873c25bbc4",
+    "adapter_config.json": "1e8f0397bcaf550425d91702d456095799d56b460e99217922f3e86e3fb7f7dc"
+  },
+  "full_restore_records": {
+    "3b": {
+      "format": "yt_manifest_restore_result_v1",
+      "verified": true,
+      "files": 9,
+      "links": 9,
+      "bytes": 6183451098,
+      "manifests": [
+        {
+          "name": "hf_model_3b_manifest.json",
+          "sha256": "c8154402bcb8e20b6241bb38dafefae6503d7fb977ca978e30b1d55dc7e858eb"
+        }
+      ]
+    },
+    "7b": {
+      "format": "yt_manifest_restore_result_v1",
+      "verified": true,
+      "files": 11,
+      "links": 11,
+      "bytes": 15242788168,
+      "manifests": [
+        {
+          "name": "hf_model_7b_manifest.json",
+          "sha256": "12a1d1f8d1e177e80a4de5e0d6dfcb5fb6cf32c15ad82230c0827c613ffc9247"
+        }
+      ]
+    }
+  },
+  "cpu_precheck": {
+    "format": "rk2_cpu_precheck_v1",
+    "imports_and_cpu_tests_and_prepare": "passed",
+    "torch": "2.9.1+cu128",
+    "packages": {
+      "transformers": "4.51.3",
+      "trl": "0.17.0",
+      "peft": "0.15.2",
+      "accelerate": "1.6.0",
+      "bitsandbytes": "0.48.2",
+      "datasets": "3.5.0"
+    },
+    "models_loaded": false,
+    "training_started": false
+  },
+  "cache_size_and_links": [
+    {
+      "repository": "Qwen/Qwen2.5-3B-Instruct",
+      "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+      "files": 9,
+      "links": 9,
+      "bytes": 6183451098
+    },
+    {
+      "repository": "Qwen/Qwen2.5-7B-Instruct",
+      "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+      "files": 11,
+      "links": 11,
+      "bytes": 15242788168
+    }
+  ],
+  "offline_config_tokenizer_checks": [
+    {
+      "repository": "Qwen/Qwen2.5-3B-Instruct",
+      "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+      "local_files_only": true,
+      "implicit_auth_disabled": true,
+      "model_type": "qwen2",
+      "sample_token_count": 33,
+      "vocabulary_size": 151665,
+      "passed": true
+    },
+    {
+      "repository": "Qwen/Qwen2.5-7B-Instruct",
+      "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+      "local_files_only": true,
+      "implicit_auth_disabled": true,
+      "model_type": "qwen2",
+      "sample_token_count": 33,
+      "vocabulary_size": 151665,
+      "passed": true
+    }
+  ],
+  "model_weight_bytes_rehashed_in_finalizer": false,
+  "model_sha_basis": "Full per-file SHA-256 verified by the reader records; current size/link layout checked again",
+  "full_models_loaded": false,
+  "gpu_used": false,
+  "network_used": false
+}

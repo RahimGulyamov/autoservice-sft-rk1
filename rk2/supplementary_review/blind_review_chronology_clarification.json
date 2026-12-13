@@ -1,0 +1,7 @@
+{
+  "note": "Chronology clarification; frozen plan bytes preserved",
+  "selection_committed_log_msk": "2026-12-13T20:36:22",
+  "sft_test_generation_started_msk": "2026-12-13T20:36:24",
+  "supplementary_plan_finalized_utc": "2026-12-13T17:38:12.510707Z",
+  "clarification": "Supplementary plan finalized after test generation started, before any answer text was inspected or prepared. Initial plan header says trials still running, but actual log shows trials and selection already finished; this phrase is inaccurate. No claim of preregistration before test generation. Both orders were fixed before review; primary frozen protocol unchanged."
+}

@@ -1,0 +1,14 @@
+{
+  "initial_loss": 0.6931471824645996,
+  "expected_initial_loss": 0.6931471805599453,
+  "policy_chosen_logp": -130.12881469726562,
+  "reference_chosen_logp": -130.12881469726562,
+  "policy_rejected_logp": -103.01399993896484,
+  "reference_rejected_logp": -103.01399993896484,
+  "manual_completion_logp": -130.16917419433594,
+  "chosen_reward": 0.0,
+  "rejected_reward": 0.0,
+  "prompt_mask_and_eos_check": "passed",
+  "finite_nonzero_policy_gradient": true,
+  "reference_and_base_have_no_gradients": true
+}

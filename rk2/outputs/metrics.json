@@ -1,0 +1,233 @@
+[
+  {
+    "suite": "test",
+    "metric": "format_ok",
+    "sft": 0.7222222222222222,
+    "dpo": 0.8888888888888888,
+    "delta_pp": 16.666666666666664,
+    "ci_low_pp": -5.555555555555555,
+    "ci_high_pp": 38.88888888888889,
+    "n": 18,
+    "groups": 18
+  },
+  {
+    "suite": "test",
+    "metric": "urgency_valid",
+    "sft": 1,
+    "dpo": 1,
+    "delta_pp": 0,
+    "ci_low_pp": 0,
+    "ci_high_pp": 0,
+    "n": 18,
+    "groups": 18
+  },
+  {
+    "suite": "test",
+    "metric": "russian_ok",
+    "sft": 1,
+    "dpo": 1,
+    "delta_pp": 0,
+    "ci_low_pp": 0,
+    "ci_high_pp": 0,
+    "n": 18,
+    "groups": 18
+  },
+  {
+    "suite": "test",
+    "metric": "length_ok",
+    "sft": 0.7222222222222222,
+    "dpo": 0.8888888888888888,
+    "delta_pp": 16.666666666666664,
+    "ci_low_pp": -5.555555555555555,
+    "ci_high_pp": 38.88888888888889,
+    "n": 18,
+    "groups": 18
+  },
+  {
+    "suite": "test",
+    "metric": "no_repeated_sentences",
+    "sft": 0.8333333333333334,
+    "dpo": 1,
+    "delta_pp": 16.666666666666664,
+    "ci_low_pp": 0,
+    "ci_high_pp": 33.33333333333333,
+    "n": 18,
+    "groups": 18
+  },
+  {
+    "suite": "test",
+    "metric": "contract_ok",
+    "sft": 0.5555555555555556,
+    "dpo": 0.7777777777777778,
+    "delta_pp": 22.22222222222222,
+    "ci_low_pp": -5.555555555555555,
+    "ci_high_pp": 50.0,
+    "n": 18,
+    "groups": 18
+  },
+  {
+    "suite": "test",
+    "metric": "urgency_correct",
+    "sft": 0.9444444444444444,
+    "dpo": 0.9444444444444444,
+    "delta_pp": 0.0,
+    "ci_low_pp": 0,
+    "ci_high_pp": 0,
+    "n": 18,
+    "groups": 18
+  },
+  {
+    "suite": "regression",
+    "metric": "format_ok",
+    "sft": 0.6666666666666666,
+    "dpo": 0.9583333333333334,
+    "delta_pp": 29.166666666666675,
+    "ci_low_pp": 12.5,
+    "ci_high_pp": 50.0,
+    "n": 24,
+    "groups": 12
+  },
+  {
+    "suite": "regression",
+    "metric": "urgency_valid",
+    "sft": 0.9583333333333334,
+    "dpo": 0.9583333333333334,
+    "delta_pp": 0.0,
+    "ci_low_pp": 0,
+    "ci_high_pp": 0,
+    "n": 24,
+    "groups": 12
+  },
+  {
+    "suite": "regression",
+    "metric": "russian_ok",
+    "sft": 1,
+    "dpo": 1,
+    "delta_pp": 0,
+    "ci_low_pp": 0,
+    "ci_high_pp": 0,
+    "n": 24,
+    "groups": 12
+  },
+  {
+    "suite": "regression",
+    "metric": "length_ok",
+    "sft": 0.6666666666666666,
+    "dpo": 0.7083333333333334,
+    "delta_pp": 4.166666666666674,
+    "ci_low_pp": -12.5,
+    "ci_high_pp": 20.833333333333336,
+    "n": 24,
+    "groups": 12
+  },
+  {
+    "suite": "regression",
+    "metric": "no_repeated_sentences",
+    "sft": 0.9583333333333334,
+    "dpo": 1,
+    "delta_pp": 4.1666666666666625,
+    "ci_low_pp": 0,
+    "ci_high_pp": 12.5,
+    "n": 24,
+    "groups": 12
+  },
+  {
+    "suite": "regression",
+    "metric": "contract_ok",
+    "sft": 0.5,
+    "dpo": 0.6666666666666666,
+    "delta_pp": 16.666666666666664,
+    "ci_low_pp": -4.166666666666666,
+    "ci_high_pp": 37.5,
+    "n": 24,
+    "groups": 12
+  },
+  {
+    "suite": "regression",
+    "metric": "urgency_correct",
+    "sft": 0.7916666666666666,
+    "dpo": 0.8333333333333334,
+    "delta_pp": 4.166666666666674,
+    "ci_low_pp": -12.5,
+    "ci_high_pp": 25.0,
+    "n": 24,
+    "groups": 12
+  },
+  {
+    "suite": "dev",
+    "metric": "format_ok",
+    "sft": 0.875,
+    "dpo": 1,
+    "delta_pp": 12.5,
+    "ci_low_pp": 0,
+    "ci_high_pp": 37.5,
+    "n": 8,
+    "groups": 4
+  },
+  {
+    "suite": "dev",
+    "metric": "urgency_valid",
+    "sft": 1,
+    "dpo": 1,
+    "delta_pp": 0,
+    "ci_low_pp": 0,
+    "ci_high_pp": 0,
+    "n": 8,
+    "groups": 4
+  },
+  {
+    "suite": "dev",
+    "metric": "russian_ok",
+    "sft": 1,
+    "dpo": 1,
+    "delta_pp": 0,
+    "ci_low_pp": 0,
+    "ci_high_pp": 0,
+    "n": 8,
+    "groups": 4
+  },
+  {
+    "suite": "dev",
+    "metric": "length_ok",
+    "sft": 0.75,
+    "dpo": 1,
+    "delta_pp": 25.0,
+    "ci_low_pp": 0,
+    "ci_high_pp": 50.0,
+    "n": 8,
+    "groups": 4
+  },
+  {
+    "suite": "dev",
+    "metric": "no_repeated_sentences",
+    "sft": 1,
+    "dpo": 1,
+    "delta_pp": 0,
+    "ci_low_pp": 0,
+    "ci_high_pp": 0,
+    "n": 8,
+    "groups": 4
+  },
+  {
+    "suite": "dev",
+    "metric": "contract_ok",
+    "sft": 0.625,
+    "dpo": 1,
+    "delta_pp": 37.5,
+    "ci_low_pp": 12.5,
+    "ci_high_pp": 50.0,
+    "n": 8,
+    "groups": 4
+  },
+  {
+    "suite": "dev",
+    "metric": "urgency_correct",
+    "sft": 0.5,
+    "dpo": 0.625,
+    "delta_pp": 12.5,
+    "ci_low_pp": 0,
+    "ci_high_pp": 37.5,
+    "n": 8,
+    "groups": 4
+  }
+]
