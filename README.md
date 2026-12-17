@@ -2,7 +2,7 @@
 
 ## Итоговый проект · поиск и проверка ответов
 
-**[Проект и инструкция](final/README.md)** · [презентация PDF](final/Defense.pdf) · [Colab](https://colab.research.google.com/github/RahimGulyamov/autoservice-sft-rk1/blob/main/final/autoservice_final.ipynb) · [веса](final/weights/) · [данные](final/data/) · [ZIP, демо и скринкаст](https://github.com/RahimGulyamov/autoservice-sft-rk1/releases/tag/final-2026-12-17)
+**[Проект и инструкция](final/README.md)** · [презентация PDF](final/Defense.pdf) · [Colab](https://colab.research.google.com/github/RahimGulyamov/autoservice-sft-rk1/blob/main/final/autoservice_final.ipynb) · [веса](final/weights/) · [данные](final/data/) · [ZIP, демо и скринкаст](https://github.com/RahimGulyamov/autoservice-sft-rk1/releases/tag/final-2026-12-17-v2)
 
 ## РК2 — DPO, 13 декабря 2026
 

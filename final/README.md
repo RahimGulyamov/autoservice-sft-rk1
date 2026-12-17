@@ -3,7 +3,7 @@
 **Рахим Гулямов · «Генеративные языковые модели» · Итоговый проект · 17 декабря 2026**
 Built with Qwen. Учебная работа подготовлена с помощью ИИ. «Север» — вымышленный сервис.
 
-[Презентация PDF, 10 слайдов](Defense.pdf) · [Редактируемые слайды с заметками](Defense.pptx) · [Скринкаст, 1 мин 21 с](https://github.com/RahimGulyamov/autoservice-sft-rk1/releases/download/final-2026-12-17/defense.mp4) · [Скачать весь проект](https://github.com/RahimGulyamov/autoservice-sft-rk1/releases/download/final-2026-12-17/autoservice-final.zip)
+[Презентация PDF, 10 слайдов](Defense.pdf) · [Редактируемые слайды с заметками](Defense.pptx) · [Скринкаст, 1 мин 21 с](https://github.com/RahimGulyamov/autoservice-sft-rk1/releases/download/final-2026-12-17-v2/defense.mp4) · [Скачать весь проект](https://github.com/RahimGulyamov/autoservice-sft-rk1/releases/download/final-2026-12-17-v2/autoservice-final.zip)
 
 [Открыть Colab](https://colab.research.google.com/github/RahimGulyamov/autoservice-sft-rk1/blob/main/final/autoservice_final.ipynb) · [Финальная LoRA](weights/) · [Корпус JSONL](data/corpus.jsonl) · [Разбор эксперимента](EXPERIMENT.md) · [Метрики](results/metrics.json) · [Лог H100](results/run.log)
 
@@ -21,7 +21,7 @@ Built with Qwen. Учебная работа подготовлена с пом�
 
 ## Показ без сети
 
-1. Распакуйте [ZIP релиза](https://github.com/RahimGulyamov/autoservice-sft-rk1/releases/tag/final-2026-12-17). Откройте `demo/index.html` двойным щелчком в браузере. Можно также [скачать только HTML](https://github.com/RahimGulyamov/autoservice-sft-rk1/releases/download/final-2026-12-17/autoservice-demo.html).
+1. Распакуйте [ZIP релиза](https://github.com/RahimGulyamov/autoservice-sft-rk1/releases/tag/final-2026-12-17-v2). Откройте `demo/index.html` двойным щелчком в браузере. Можно также [скачать только HTML](https://github.com/RahimGulyamov/autoservice-sft-rk1/releases/download/final-2026-12-17-v2/autoservice-demo.html).
 2. Выберите «Код услуги», «Нет в каталоге», «Давление масла» и «Ошибка поиска». Слева видны три карточки и их оценки. Справа можно открыть полные ответы и сравнить оба правила. В списке 65 запросов.
 3. Браузер заново ранжирует 52 карточки по сохранённым векторам. Ответы получены ранее на H100. Для нового вопроса используйте локальный поиск или последнюю ячейку Colab. [Резервная запись](demo/defense.mp4) без звука показывает архивные ответы, а в конце — живой поиск на новом запросе.
 
