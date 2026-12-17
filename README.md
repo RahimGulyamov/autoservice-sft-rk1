@@ -1,5 +1,9 @@
 # Генеративные языковые модели: автосервис
 
+## Итоговый проект · поиск и проверка ответов
+
+**[Проект и инструкция](final/README.md)** · [презентация PDF](final/Defense.pdf) · [Colab](https://colab.research.google.com/github/RahimGulyamov/autoservice-sft-rk1/blob/main/final/autoservice_final.ipynb) · [веса](final/weights/) · [данные](final/data/) · [ZIP, демо и скринкаст](https://github.com/RahimGulyamov/autoservice-sft-rk1/releases/tag/final-2026-12-17)
+
 ## РК2 — DPO, 13 декабря 2026
 
 **[Отчёт PDF, 10 страниц](rk2/REPORT_FINAL_RK2.pdf)** · [все материалы РК2](rk2/README.md) · [Colab T4 «Выполнить всё»](https://colab.research.google.com/github/RahimGulyamov/autoservice-sft-rk1/blob/main/rk2/autoservice_rk2_fresh_colab.ipynb) · [полный пакет](https://github.com/RahimGulyamov/autoservice-sft-rk1/releases/tag/rk2-2026-12-13).

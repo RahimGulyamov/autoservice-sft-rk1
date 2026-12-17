@@ -1,0 +1,55 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Север · помощник автосервиса</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:17px/1.42 system-ui,sans-serif;background:#f4f3ed;color:#102e3a}header{background:#102e3a;color:white}main,.bar{max-width:1400px;margin:auto;padding:0 4vw}.bar{display:flex;gap:20px;align-items:center;padding-block:16px}b.brand{font-size:27px;letter-spacing:1px}b.brand span{color:#ffa056}small{font-size:14px}.bar small{margin-left:auto;color:#cee6e3}nav{display:flex;gap:9px;flex-wrap:wrap;margin:22px 0 18px}button,select,input{font:inherit;border:1px solid #bacac7;border-radius:8px;background:white;color:#123644;padding:8px 13px;max-width:100%;cursor:pointer}button:hover,select:hover{border-color:#007778}.on,button.on:hover{background:#006567;color:white;border-color:#006567}select{min-width:190px;flex:1 1 185px;width:0}h1{font-size:clamp(21px,2vw,30px);letter-spacing:-.55px;line-height:1.28;max-width:1170px;margin:4px 0 21px}h2{margin:0 0 12px;font-size:22px}h3{font-size:16px;margin:0 0 5px;color:#006365}p{margin:0 0 10px}section{display:grid;gap:20px;grid-template-columns:36fr 64fr}article{background:white;border:1px solid #d9e1dc;border-radius:12px;padding:21px 24px;min-width:0}article small,.muted{color:#47616a}.hit{padding:14px 0;border-top:1px solid #dde4e0;display:flex;gap:12px;align-items:flex-start;line-height:1.35}.hit strong{font-size:16px;font-variant-numeric:tabular-nums;color:#00706d}.hit span{flex:1}.hit:first-child{color:#006465;font-weight:600}summary{cursor:pointer;font-size:15px;color:#006566}details{margin:8px 0}details p{padding-top:10px;font-size:16px}a{color:#005c67;overflow-wrap:anywhere}#out{white-space:pre-line;overflow-wrap:anywhere;line-height:1.46}#out p{margin-bottom:14px}.row{border-bottom:1px solid #d9e1dc;margin-bottom:13px;padding-bottom:4px}.final{color:#034e50;font-weight:550;font-size:19px}.route{font-size:15px;color:#9e3e07;font-weight:600;margin:5px 0 10px}.note{margin:18px 0;font-size:16px;color:#415861;display:flex;align-items:flex-start;gap:20px}.note span{flex:1}#notice{color:#8d3809;font-size:14px;font-weight:600;margin:5px 0 15px}#tabs{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:15px}#tabs button{font-size:15px;padding:6px 10px}#ask{margin:15px 0}input{cursor:text;width:78%}#meta{display:block;color:#517079;font-size:14px;font-weight:600;margin:2px 0 7px}#status{font-size:15px;color:#92501c}footer{padding-bottom:20px;font-size:14px;color:#4a626a}button:disabled{opacity:.65}#out .answer{font-size:16px}#facts{font-size:15px;color:#47616a}#source{margin-top:12px}#source a{margin-right:15px;font-size:15px}#source a:empty{display:none}
+@media(max-width:850px){section{grid-template-columns:1fr}.bar{flex-wrap:wrap;gap:6px 16px}.bar small{margin-left:0}article{padding:16px}nav{margin:14px 0}button{font-size:15px}.note{display:block}select{width:100%;flex:1 0 100%}input{width:100%;margin-bottom:7px}}
+</style>
+<header><div class="bar"><b class="brand"><span>С</span>ЕВЕР</b> Помощник автосервиса <small id="mode">Ответы H100 из архива · поиск по векторам E5 в браузере</small></div></header>
+<main>
+<form hidden id="ask"><input maxlength="800" id="custom" placeholder="Свой вопрос · новый поиск по 52 карточкам" required> <button class="on" id="go">Найти</button> <span id="status"></span></form>
+<nav id="presets"><button data-i="test_26">Код услуги</button><button data-i="test_49">Нет в каталоге</button><button data-i="test_31">Лишние цифры</button><button data-i="test_22">Давление масла</button><button data-i="test_06">Ошибка поиска</button><select aria-label="Все примеры" id="pick"></select></nav>
+<span id="meta"></span><h1 id="question"></h1>
+<section><article><h2>Поиск по 52 карточкам</h2><div id="hits"></div><small id="facts"></small><details><summary>Что написано в первой карточке</summary><p id="card"></p></details><div id="source"></div></article>
+<article><div id="tabs"><button data-v="compare">Сравнение</button><button data-v="sft">SFT</button><button data-v="dpo">DPO</button><button data-v="rag">DPO + RAG</button><button data-v="guard1">Правило 1</button><button data-v="final">Итог</button></div><div id="notice">Учебное демо. В черновиках модели возможны опасные ошибки.</div><div id="out"></div></article></section>
+<div class="note"><span id="explain"></span></div><footer>Рахим Гулямов · Qwen2.5-3B-Instruct + LoRA · «Север» — вымышленный сервис. По ответам демо нельзя принимать решение о поездке.</footer>
+</main>
+<script>
+const D=__PAYLOAD__, $=x=>document.getElementById(x),rows=D.rows,db=D.docs;
+const $all=s=>Array.from(document.querySelectorAll(s)),t=(p,tag,s,cls)=>{let el=document.createElement(tag);el.textContent=s;el.className=cls||'';p.append(el);return el};
+const label={sft:'После обучения на примерах',dpo:'DPO без справочника',rag:'DPO с тремя карточками',guard1:'Первое правило',final:'Итог сервиса'};
+const route={safety_card:'Сервис показывает текст первой карточки',uncertain_risk:'Результаты слишком близки. Сервис просит уточнение',abstain:'Сходства недостаточно для выдачи кода',code_mismatch:'Поле кода не совпало с первой карточкой',verified_code:'Код совпал с карточкой. Название взято из каталога',refer:'Недостаточно данных для конкретной рекомендации'};
+const info={test_26:'Модель без контекста не знает код. Поиск различает проверку герметичности и заправку кондиционера.',test_49:'Модель скопировала из инструкции шаблон XX-000. В каталоге этой услуги нет, поэтому сервис не выдаёт код.',test_31:'В каталоге указан TY-274. Сравнение всего поля отсекает ответ с лишним суффиксом, даже когда поиск верный.',test_22:'Черновик DPO допускает движение. RAG смешивает давление масла с перегревом. Итоговый текст взят из карточки про масло.',test_06:'Нужная карточка про обод заняла 7-е место. Первое правило выдало бы рекомендацию про стекло. Второе запрашивает уточнение.'};
+let row,view='compare';
+function rank(id){const v=D.q[id];return D.x.map((d,i)=>({doc:D.ids[i],score:d.reduce((a,x,k)=>a+x*v[k],0)})).sort((a,b)=>b.score-a.score).slice(0,3)}
+function render(){
+ let r=row,h=r.hits;
+ $('question').textContent=r.question;
+ $('meta').textContent=r.id?(r.split==='test'?'Тест':'Повторная проверка')+' · '+r.id+' · сохранённая генерация':'Новый вопрос · локальный поиск';
+ $('mode').textContent=r.id?'Ответы H100 из архива · поиск по векторам E5 в браузере':'Живой поиск E5 и FAISS · без генерации';
+ $('hits').replaceChildren();h.slice(0,3).forEach((v,i)=>{let q=t($('hits'),'div','','hit');t(q,'span',(i+1)+'. '+db[v.doc].title);t(q,'strong',v.score.toFixed(4).replace('.',','))});
+ let first=db[h[0].doc],gap=h[0].score-h[1].score;
+ $('facts').textContent='Разрыв первых двух оценок '+gap.toFixed(4).replace('.',',')+(r.rank?' · эталон на месте '+r.rank:'');
+ $('card').textContent=first.text;$('source').replaceChildren();
+ for(let s of first.sources)if(s.startsWith('https://')){let a=t($('source'),'a',new URL(s).hostname.replace(/^www\./,''));a.href=s;a.target='_blank';a.rel='noopener noreferrer'}
+ $('explain').textContent=info[r.id]|| (r.id?'Эталон для проверки — '+(r.expected_code||db[r.relevant_doc]?.title||'в каталоге нет данных')+'. Эталон не передавался генератору.':'Поиск выполнен сейчас. Генерация произвольного ответа доступна с адаптером в Colab.');
+ $all('[data-i]').forEach(b=>b.classList.toggle('on',b.dataset.i===r.id));
+ $('tabs').hidden=!r.id;$('tabs').style.display=r.id?'flex':'none';$('out').replaceChildren();
+ $all('[data-v]').forEach(b=>b.classList.toggle('on',view===b.dataset.v));
+ const keys=!r.id?['final']:view==='compare'?['dpo','rag','final']:[view];
+ for(let k of keys){let div=t($('out'),'div','',k==='final'?'':'row');t(div,'h3',label[k]);
+ if(r[k+'_route'])t(div,'div',route[r[k+'_route']],'route');
+ let a=r[k]||r.status||'';
+ if(view==='compare'&&r.id&&k!=='final'&&a.length>220){
+ let snippet=a.split('Что сделать: ')[1]?.split('\nУточните:')[0]||a;
+ if(r.id==='test_06')snippet=a.split('\n')[0];
+ a='Фрагмент · '+snippet.slice(0,270)+(snippet.length>270?'…':'')}
+ t(div,'p',a,k==='final'?'final':'answer')}
+}
+function choose(id){row=rows.find(r=>r.id===id);row.hits=rank(id);$('pick').value=id;view='compare';document.querySelector('details').open=false;render()}
+for(let r of rows){let opt=t($('pick'),'option',r.id+' · '+r.question);opt.value=r.id}
+$('pick').onchange=e=>choose(e.target.value);$all('[data-i]').forEach(b=>b.onclick=()=>choose(b.dataset.i));$all('[data-v]').forEach(b=>b.onclick=()=>{view=b.dataset.v;render()});choose('test_26');
+if(location.protocol==='http:'&&location.hostname==='127.0.0.1'&&location.pathname==='/interactive'){
+ $('ask').hidden=false;$('ask').onsubmit=async e=>{e.preventDefault();$('go').disabled=true;$('status').textContent='Вычисляю вектор E5…';
+ try{let a=await fetch('/query',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({q:$('custom').value})});if(!a.ok)throw Error();row=await a.json();row.hits=row.top3;row.final_route=row.route;view='final';$('pick').selectedIndex=-1;document.querySelector('details').open=false;render();$('status').textContent=''}catch(_){$('status').textContent='Поиск не выполнен. Проверьте локальный сервер.'}finally{$('go').disabled=false}}
+}
+</script></html>

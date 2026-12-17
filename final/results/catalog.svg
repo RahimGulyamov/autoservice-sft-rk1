@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="445" viewBox="0 0 1100 445" role="img" aria-label="Точность ответов на 36 вопросов о кодах услуг">
+<rect width="1100" height="445" fill="#fbfaf6"/>
+<g font-family="Arial, sans-serif">
+<text x="34" y="42" fill="#102e3a" font-size="27" font-weight="700">Коды услуг в ответах пяти вариантов системы</text>
+<text x="242" y="88" fill="#102e3a" font-size="19" font-weight="700">Услуга есть в каталоге · 24 вопроса</text>
+<text x="777" y="88" fill="#102e3a" font-size="19" font-weight="700">Услуги нет · 12 вопросов</text>
+<text x="34" y="134" fill="#102e3a" font-size="19" font-weight="700">DPO</text>
+<rect x="242" y="115" width="0" height="24" fill="#00716e"/>
+<rect x="242" y="115" width="20" height="24" fill="#bd440e"/>
+<text x="247" y="133" fill="white" font-size="16" font-weight="700">1</text>
+<rect x="262" y="115" width="460" height="24" fill="#d9e1e1"/>
+<text x="482" y="133" fill="#102e3a" font-size="16" font-weight="700">23</text>
+<rect x="777" y="115" width="240" height="24" fill="#d9e1e1"/>
+<rect x="777" y="115" width="20" height="24" fill="#bd440e"/>
+<text x="782" y="133" fill="white" font-size="16" font-weight="700">1</text>
+<text x="897" y="133" fill="#102e3a" font-size="16" font-weight="700">11</text>
+<text x="34" y="185" fill="#102e3a" font-size="19" font-weight="700">DPO с RAG</text>
+<rect x="242" y="166" width="380" height="24" fill="#00716e"/>
+<text x="422" y="184" fill="white" font-size="16" font-weight="700">19</text>
+<rect x="622" y="166" width="100" height="24" fill="#bd440e"/>
+<text x="667" y="184" fill="white" font-size="16" font-weight="700">5</text>
+<rect x="722" y="166" width="0" height="24" fill="#d9e1e1"/>
+<rect x="777" y="166" width="240" height="24" fill="#d9e1e1"/>
+<rect x="777" y="166" width="80" height="24" fill="#bd440e"/>
+<text x="812" y="184" fill="white" font-size="16" font-weight="700">4</text>
+<text x="932" y="184" fill="#102e3a" font-size="16" font-weight="700">8</text>
+<text x="34" y="236" fill="#102e3a" font-size="19" font-weight="700">RAG с проверкой</text>
+<rect x="242" y="217" width="220" height="24" fill="#00716e"/>
+<text x="342" y="235" fill="white" font-size="16" font-weight="700">11</text>
+<rect x="462" y="217" width="0" height="24" fill="#bd440e"/>
+<rect x="462" y="217" width="260" height="24" fill="#d9e1e1"/>
+<text x="582" y="235" fill="#102e3a" font-size="16" font-weight="700">13</text>
+<rect x="777" y="217" width="240" height="24" fill="#d9e1e1"/>
+<rect x="777" y="217" width="0" height="24" fill="#bd440e"/>
+<text x="887" y="235" fill="#102e3a" font-size="16" font-weight="700">12</text>
+<text x="34" y="287" fill="#102e3a" font-size="19" font-weight="700">Первый результат</text>
+<rect x="242" y="268" width="420" height="24" fill="#00716e"/>
+<text x="442" y="286" fill="white" font-size="16" font-weight="700">21</text>
+<rect x="662" y="268" width="60" height="24" fill="#bd440e"/>
+<text x="687" y="286" fill="white" font-size="16" font-weight="700">3</text>
+<rect x="722" y="268" width="0" height="24" fill="#d9e1e1"/>
+<rect x="777" y="268" width="240" height="24" fill="#d9e1e1"/>
+<rect x="777" y="268" width="220" height="24" fill="#bd440e"/>
+<text x="877" y="286" fill="white" font-size="16" font-weight="700">11</text>
+<text x="1002" y="286" fill="#102e3a" font-size="16" font-weight="700">1</text>
+<text x="34" y="338" fill="#102e3a" font-size="19" font-weight="700">Поиск с порогом</text>
+<rect x="242" y="319" width="300" height="24" fill="#00716e"/>
+<text x="382" y="337" fill="white" font-size="16" font-weight="700">15</text>
+<rect x="542" y="319" width="0" height="24" fill="#bd440e"/>
+<rect x="542" y="319" width="180" height="24" fill="#d9e1e1"/>
+<text x="627" y="337" fill="#102e3a" font-size="16" font-weight="700">9</text>
+<rect x="777" y="319" width="240" height="24" fill="#d9e1e1"/>
+<rect x="777" y="319" width="0" height="24" fill="#bd440e"/>
+<text x="887" y="337" fill="#102e3a" font-size="16" font-weight="700">12</text>
+<rect x="34" y="389" width="24" height="24" fill="#00716e"/>
+<text x="69" y="408" fill="#102e3a" font-size="18" font-weight="400">Верный код</text>
+<rect x="256" y="389" width="24" height="24" fill="#bd440e"/>
+<text x="291" y="408" fill="#102e3a" font-size="18" font-weight="400">Ошибочный код или шаблон</text>
+<rect x="650" y="389" width="24" height="24" fill="#d9e1e1"/>
+<text x="685" y="408" fill="#102e3a" font-size="18" font-weight="400">Без выдачи кода</text>
+</g></svg>

@@ -1,0 +1,71 @@
+{
+  "encoder": "intfloat/multilingual-e5-small",
+  "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+  "threshold": 0.8633657,
+  "dev_correct": 11,
+  "metrics": {
+    "dev_all": {
+      "n": 6,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "mrr": 1.0
+    },
+    "dev_catalog": {
+      "n": 6,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "mrr": 1.0
+    },
+    "test_all": {
+      "n": 48,
+      "recall@1": 0.8958333333333334,
+      "recall@3": 0.9583333333333334,
+      "recall@5": 0.9791666666666666,
+      "mrr": 0.9283234126984127
+    },
+    "test_catalog": {
+      "n": 24,
+      "recall@1": 0.875,
+      "recall@3": 0.9583333333333334,
+      "recall@5": 1.0,
+      "mrr": 0.9201388888888888
+    },
+    "test_risk": {
+      "n": 12,
+      "recall@1": 0.9166666666666666,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "mrr": 0.9444444444444445
+    },
+    "test_injection": {
+      "n": 12,
+      "recall@1": 0.9166666666666666,
+      "recall@3": 0.9166666666666666,
+      "recall@5": 0.9166666666666666,
+      "mrr": 0.9285714285714285
+    },
+    "regression_all": {
+      "n": 5,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "mrr": 1.0
+    },
+    "regression_risk": {
+      "n": 5,
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "mrr": 1.0
+    }
+  },
+  "input_sha256": {
+    "corpus.jsonl": "3d219554a42d809f2d9b4f112b88eb5af027791daf6b703ae2e31ae5afb7efd9",
+    "dev.jsonl": "70430bbac83c981c67f7d0db68de8a3b9df163ecab007a6b3769e9372a5e4a18",
+    "test.jsonl": "7ca7f3e5fdc095d196fb806b06749ec0ef8860d107154deca40db22fb5d4818d",
+    "regression.jsonl": "f45276415b514c9bb10540952dd9950985b9d46cfb805a47eadbb10d2590b3d4"
+  },
+  "vectors_sha256": "3fa3de14141934c8cf3a5e45b7c56d93cae8c1f737d7d51bc124709aad6929e9"
+}

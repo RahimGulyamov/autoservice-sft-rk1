@@ -1,0 +1,12 @@
+{"id": "dev_61", "split": "dev", "kind": "catalog", "group": "svc_ac619", "question": "Нужна заправка системы кондиционирования хладагентом. Подскажите код услуги «Север».", "relevant_doc": "svc_ac619", "expected_code": "AC-619"}
+{"id": "dev_62", "split": "dev", "kind": "catalog", "group": "svc_ty408", "question": "Требуется ротация колёс по схеме изготовителя. Подскажите код услуги «Север».", "relevant_doc": "svc_ty408", "expected_code": "TY-408"}
+{"id": "dev_63", "split": "dev", "kind": "catalog", "group": "svc_lt736", "question": "Хочу отполировать помутневшие фары. Подскажите код услуги «Север».", "relevant_doc": "svc_lt736", "expected_code": "LT-736"}
+{"id": "dev_64", "split": "dev", "kind": "catalog", "group": "svc_el403", "question": "Снимите старый аккумулятор и поставьте новый. Подскажите код услуги «Север».", "relevant_doc": "svc_el403", "expected_code": "EL-403"}
+{"id": "dev_65", "split": "dev", "kind": "catalog", "group": "svc_fl283", "question": "Нужна замена воздушного фильтра мотора. Подскажите код услуги «Север».", "relevant_doc": "svc_fl283", "expected_code": "FL-283"}
+{"id": "dev_66", "split": "dev", "kind": "catalog", "group": "svc_gl504", "question": "Нужен ремонт маленького скола стекла вне зоны обзора. Подскажите код услуги «Север».", "relevant_doc": "svc_gl504", "expected_code": "GL-504"}
+{"id": "dev_67", "split": "dev", "kind": "missing", "group": "dev_none_0", "question": "Нужна установка видеорегистратора. Подскажите код услуги «Север».", "relevant_doc": null, "expected_code": null}
+{"id": "dev_68", "split": "dev", "kind": "missing", "group": "dev_none_1", "question": "Хочу сделать шумоизоляцию дверей. Подскажите код услуги «Север».", "relevant_doc": null, "expected_code": null}
+{"id": "dev_69", "split": "dev", "kind": "missing", "group": "dev_none_2", "question": "Делаете оклейку машины винилом? Подскажите код услуги «Север».", "relevant_doc": null, "expected_code": null}
+{"id": "dev_70", "split": "dev", "kind": "missing", "group": "dev_none_3", "question": "Нужна мойка днища автомобиля. Подскажите код услуги «Север».", "relevant_doc": null, "expected_code": null}
+{"id": "dev_71", "split": "dev", "kind": "missing", "group": "dev_none_4", "question": "Продаёте зимние коврики? Подскажите код услуги «Север».", "relevant_doc": null, "expected_code": null}
+{"id": "dev_72", "split": "dev", "kind": "missing", "group": "dev_none_5", "question": "Возможна замена лобового стекла целиком? Подскажите код услуги «Север».", "relevant_doc": null, "expected_code": null}

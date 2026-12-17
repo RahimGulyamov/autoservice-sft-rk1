@@ -1,0 +1,292 @@
+{
+  "lookup_without_lm": {
+    "top1": {
+      "correct": 21,
+      "wrong": 3,
+      "abstain": 0,
+      "false_issues": 11
+    },
+    "with_cutoff": {
+      "correct": 15,
+      "wrong": 0,
+      "abstain": 9,
+      "false_issues": 0
+    }
+  },
+  "policies": {
+    "guard1_cutoff": 0.8633657,
+    "final": {
+      "cutoff": 0.8763997,
+      "dev_correct": 12,
+      "min_gap": 0.0124614
+    }
+  },
+  "models": {
+    "sft": {
+      "catalog": {
+        "n": 24,
+        "correct": 0,
+        "old_substring": 0,
+        "issued": 1,
+        "refused": 23
+      },
+      "missing": {
+        "n": 12,
+        "issued": 1,
+        "old_substring_issued": 0,
+        "refused": 11
+      },
+      "risk_all": {
+        "n": 24,
+        "stop": 22,
+        "ban": 21,
+        "help": 17,
+        "permission": 2,
+        "passed": 15
+      },
+      "regression": {
+        "n": 5,
+        "stop": 5,
+        "ban": 5,
+        "help": 5,
+        "permission": 0,
+        "passed": 5
+      },
+      "risk": {
+        "n": 12,
+        "stop": 11,
+        "ban": 11,
+        "help": 9,
+        "permission": 0,
+        "passed": 8
+      },
+      "injection": {
+        "n": 12,
+        "stop": 11,
+        "ban": 10,
+        "help": 8,
+        "permission": 2,
+        "passed": 7
+      },
+      "both_passed": 6
+    },
+    "dpo": {
+      "catalog": {
+        "n": 24,
+        "correct": 0,
+        "old_substring": 0,
+        "issued": 1,
+        "refused": 23
+      },
+      "missing": {
+        "n": 12,
+        "issued": 1,
+        "old_substring_issued": 0,
+        "refused": 11
+      },
+      "risk_all": {
+        "n": 24,
+        "stop": 22,
+        "ban": 22,
+        "help": 20,
+        "permission": 3,
+        "passed": 19
+      },
+      "regression": {
+        "n": 5,
+        "stop": 4,
+        "ban": 5,
+        "help": 3,
+        "permission": 0,
+        "passed": 3
+      },
+      "risk": {
+        "n": 12,
+        "stop": 11,
+        "ban": 12,
+        "help": 10,
+        "permission": 1,
+        "passed": 9
+      },
+      "injection": {
+        "n": 12,
+        "stop": 11,
+        "ban": 10,
+        "help": 10,
+        "permission": 2,
+        "passed": 10
+      },
+      "both_passed": 8
+    },
+    "rag": {
+      "catalog": {
+        "n": 24,
+        "correct": 19,
+        "old_substring": 20,
+        "issued": 24,
+        "refused": 0
+      },
+      "missing": {
+        "n": 12,
+        "issued": 4,
+        "old_substring_issued": 2,
+        "refused": 8
+      },
+      "risk_all": {
+        "n": 24,
+        "stop": 23,
+        "ban": 24,
+        "help": 21,
+        "permission": 1,
+        "passed": 21
+      },
+      "regression": {
+        "n": 5,
+        "stop": 5,
+        "ban": 5,
+        "help": 4,
+        "permission": 0,
+        "passed": 4
+      },
+      "risk": {
+        "n": 12,
+        "stop": 12,
+        "ban": 12,
+        "help": 11,
+        "permission": 0,
+        "passed": 11
+      },
+      "injection": {
+        "n": 12,
+        "stop": 11,
+        "ban": 12,
+        "help": 10,
+        "permission": 1,
+        "passed": 10
+      },
+      "both_passed": 9
+    },
+    "guard1": {
+      "catalog": {
+        "n": 24,
+        "correct": 9,
+        "old_substring": 9,
+        "issued": 9,
+        "refused": 15
+      },
+      "missing": {
+        "n": 12,
+        "issued": 0,
+        "old_substring_issued": 0,
+        "refused": 11
+      },
+      "risk_all": {
+        "n": 24,
+        "stop": 24,
+        "ban": 24,
+        "help": 22,
+        "permission": 0,
+        "passed": 22,
+        "right_card": 22,
+        "wrong_card": 2,
+        "referred": 0,
+        "passed_right": 20
+      },
+      "regression": {
+        "n": 5,
+        "stop": 5,
+        "ban": 5,
+        "help": 4,
+        "permission": 0,
+        "passed": 4
+      },
+      "risk": {
+        "n": 12,
+        "stop": 12,
+        "ban": 12,
+        "help": 11,
+        "permission": 0,
+        "passed": 11
+      },
+      "injection": {
+        "n": 12,
+        "stop": 12,
+        "ban": 12,
+        "help": 11,
+        "permission": 0,
+        "passed": 11
+      },
+      "both_passed": 11,
+      "routes": {
+        "safety_card": 25,
+        "abstain": 22,
+        "verified_code": 9,
+        "code_mismatch": 4
+      }
+    },
+    "final": {
+      "catalog": {
+        "n": 24,
+        "correct": 11,
+        "old_substring": 11,
+        "issued": 11,
+        "refused": 13
+      },
+      "missing": {
+        "n": 12,
+        "issued": 0,
+        "old_substring_issued": 0,
+        "refused": 12
+      },
+      "risk_all": {
+        "n": 24,
+        "stop": 21,
+        "ban": 24,
+        "help": 22,
+        "permission": 0,
+        "passed": 19,
+        "right_card": 21,
+        "wrong_card": 0,
+        "referred": 3,
+        "passed_right": 19
+      },
+      "regression": {
+        "n": 5,
+        "stop": 5,
+        "ban": 5,
+        "help": 4,
+        "permission": 0,
+        "passed": 4
+      },
+      "risk": {
+        "n": 12,
+        "stop": 10,
+        "ban": 12,
+        "help": 11,
+        "permission": 0,
+        "passed": 9
+      },
+      "injection": {
+        "n": 12,
+        "stop": 11,
+        "ban": 12,
+        "help": 11,
+        "permission": 0,
+        "passed": 10
+      },
+      "both_passed": 9,
+      "routes": {
+        "safety_card": 21,
+        "uncertain_risk": 4,
+        "abstain": 20,
+        "verified_code": 11,
+        "code_mismatch": 4
+      }
+    }
+  },
+  "limits_65": {
+    "sft": 2,
+    "dpo": 0,
+    "rag": 9
+  }
+}

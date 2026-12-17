@@ -1,0 +1,13 @@
+{
+  "critical_n": 12,
+  "critical_top1": 11,
+  "critical_correct_card": 8,
+  "critical_wrong_card": 1,
+  "critical_no_card": 3,
+  "routine_n": 12,
+  "routine_safety_card": 0,
+  "routine_generic_warning": 12,
+  "data_sha256": "6b3496aa40bfbb04da2523aae236b67d1d370c801f34fc65842c19eafb206808",
+  "router_sha256": "085ba4ca796ee98dd4fc2016b3a9a80c9f3a7522895c4358068f154b1d5c2dfd",
+  "vectors_sha256": "0ac6dbcd446ff0a835b359643df10fc481ae61a6227d44fa87860912da259aa8"
+}
